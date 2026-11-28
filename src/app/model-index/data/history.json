@@ -475506,7 +475506,7 @@
     },
     {
       "date": "2026-11-28",
-      "generatedAt": "2026-11-28T14:49:16.405Z",
+      "generatedAt": "2026-11-28T23:11:21.540Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -475721,7 +475721,7 @@
         "gemini-3-1-pro": {
           "name": "Gemini 3.1 Pro",
           "org": "Google",
-          "index": 54.5,
+          "index": 54.6,
           "rank": 27,
           "covered": 10
         },
@@ -477076,13 +477076,6 @@
           "rank": null,
           "covered": 3
         },
-        "qwen3-max": {
-          "name": "Qwen3 Max",
-          "org": "Alibaba",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "longcat-2-0": {
           "name": "LongCat 2.0",
           "org": "LongCat",
@@ -477139,19 +477132,19 @@
           "rank": null,
           "covered": 4
         },
-        "lfm3-1-7b": {
-          "name": "LFM3 1.7B",
-          "org": "Liquid AI",
-          "index": null,
-          "rank": null,
-          "covered": 2
-        },
         "grok-4-3": {
           "name": "Grok 4.3",
           "org": "SpaceXAI",
           "index": null,
           "rank": null,
           "covered": 6
+        },
+        "lfm3-1-7b": {
+          "name": "LFM3 1.7B",
+          "org": "Liquid AI",
+          "index": null,
+          "rank": null,
+          "covered": 2
         },
         "grok-build-0-1": {
           "name": "Grok Build 0.1",
@@ -477237,6 +477230,13 @@
           "rank": null,
           "covered": 12
         },
+        "qwen-3-max-thinking": {
+          "name": "Qwen 3 Max Thinking",
+          "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "gpt-4-1": {
           "name": "GPT-4.1",
           "org": "OpenAI",
@@ -477299,6 +477299,13 @@
           "index": null,
           "rank": null,
           "covered": 2
+        },
+        "qwen3-max": {
+          "name": "Qwen3 Max",
+          "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 3
         },
         "gemini-2-5-flash": {
           "name": "Gemini 2.5 Flash",
@@ -477370,6 +477377,13 @@
           "rank": null,
           "covered": 4
         },
+        "nemotron-3-5-30b-a3b": {
+          "name": "Nemotron 3.5 30B-A3B",
+          "org": "NVIDIA",
+          "index": null,
+          "rank": null,
+          "covered": 0
+        },
         "gui-owl-1-5-32b": {
           "name": "GUI-Owl-1.5 32B",
           "org": "Alibaba",
@@ -477418,13 +477432,6 @@
           "index": null,
           "rank": null,
           "covered": 1
-        },
-        "nemotron-3-5-30b-a3b": {
-          "name": "Nemotron 3.5 30B-A3B",
-          "org": "NVIDIA",
-          "index": null,
-          "rank": null,
-          "covered": 0
         },
         "opencua-32b": {
           "name": "Opencua 32B",
@@ -477748,12 +477755,19 @@
           "rank": null,
           "covered": 2
         },
+        "trinity-large-thinking": {
+          "name": "Trinity Large Thinking",
+          "org": "Arcee",
+          "index": null,
+          "rank": null,
+          "covered": 4
+        },
         "trinity-large": {
           "name": "Trinity Large",
           "org": "Arcee",
           "index": null,
           "rank": null,
-          "covered": 5
+          "covered": 2
         },
         "glm-4-6v": {
           "name": "GLM-4.6V",
@@ -477888,19 +477902,19 @@
           "rank": null,
           "covered": 1
         },
-        "qwen2-5-max": {
-          "name": "Qwen2.5 Max",
-          "org": "Alibaba",
-          "index": null,
-          "rank": null,
-          "covered": 2
-        },
         "gpt-4-5": {
           "name": "GPT-4.5",
           "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 5
+        },
+        "qwen2-5-max": {
+          "name": "Qwen2.5 Max",
+          "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 2
         },
         "ring-2-6-1t": {
           "name": "Ring 2.6.1T",
@@ -478630,13 +478644,6 @@
           "rank": null,
           "covered": 2
         },
-        "mixtral-8x22b-instruct": {
-          "name": "Mixtral 8x22B Instruct",
-          "org": "Mistral",
-          "index": null,
-          "rank": null,
-          "covered": 4
-        },
         "mixtral-8x7b-instruct": {
           "name": "Mixtral 8x7B Instruct",
           "org": "Mistral",
@@ -479119,6 +479126,13 @@
           "index": null,
           "rank": null,
           "covered": 1
+        },
+        "mixtral-8x22b-instruct": {
+          "name": "Mixtral 8x22B Instruct",
+          "org": "Mistral",
+          "index": null,
+          "rank": null,
+          "covered": 4
         },
         "mistral-small-3-24b-instruct": {
           "name": "Mistral Small 3 24B Instruct",
