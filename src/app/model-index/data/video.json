@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:51:16.029Z",
+  "generatedAt": "2026-12-01T08:12:05.241Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -7,7 +7,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-01",
       "metric": "elo",
       "logo": "/model-index/logos/aa-text-to-video.ico",
       "category": "Text-to-video",
@@ -23,8 +23,8 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/text-to-video",
-      "retrievedAt": "2026-11-30",
-      "snapshot": "Nov 9, 2026 — across 50 models",
+      "retrievedAt": "2026-12-01",
+      "snapshot": "Nov 30, 2026 — across 51 models",
       "metric": "elo",
       "category": "Text-to-video",
       "domain": "Text-to-video",
@@ -39,7 +39,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-01",
       "metric": "elo",
       "logo": "/model-index/logos/aa-image-to-video.ico",
       "category": "Image-to-video",
@@ -186,7 +186,7 @@
     {
       "id": "ltx-2-19b",
       "name": "LTX-2 19B",
-      "org": "Lightricks",
+      "org": "lightricks",
       "size": { "paramsB": 19, "source": "name" }
     },
     { "id": "magi-2", "name": "MAGI 2", "org": "Other" },
@@ -443,7 +443,7 @@
       "name": "Kandinsky 5.0 Video Pro",
       "org": "Kandinsky"
     },
-    { "id": "pixverse-v5-6", "name": "PixVerse V5.6", "org": "PixVerse" },
+    { "id": "pixverse-v5-6", "name": "PixVerse V5.6", "org": "pixverse" },
     { "id": "pixverse-v6-max", "name": "PixVerse V6 Max", "org": "PixVerse" },
     { "id": "pixverse-v6", "name": "PixVerse V6", "org": "PixVerse" },
     { "id": "boreal", "name": "Boreal", "org": "Other" },
@@ -477,7 +477,7 @@
         }
       }
     },
-    { "id": "p-video", "name": "P Video", "org": "Pruna AI" },
+    { "id": "p-video", "name": "P Video", "org": "pruna" },
     {
       "id": "sora",
       "name": "Sora",
@@ -523,7 +523,7 @@
     {
       "modelId": "happyhorse-1-0",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1429,
+      "raw": 1428,
       "stderr": 12,
       "sourceLabel": "HappyHorse 1.0"
     },
@@ -586,7 +586,7 @@
     {
       "modelId": "gemini-omni-flash-1-1",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1513,
+      "raw": 1514,
       "stderr": 15,
       "sourceLabel": "Gemini Omni 1.1 Flash"
     },
@@ -621,8 +621,8 @@
     {
       "modelId": "gemini-omni-flash-1-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1540,
-      "stderr": 16,
+      "raw": 1541,
+      "stderr": 8,
       "sourceLabel": "Gemini Omni 1.2 Flash"
     },
     {
@@ -656,7 +656,7 @@
     {
       "modelId": "grok-imagine-video-1-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1488,
+      "raw": 1487,
       "stderr": 19,
       "sourceLabel": "Grok Imagine Video 1.5"
     },
@@ -670,14 +670,14 @@
     {
       "modelId": "hunyuanvideo-1-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1168,
+      "raw": 1166,
       "stderr": 16,
       "sourceLabel": "HunyuanVideo 1.5"
     },
     {
       "modelId": "seedance-1-5-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1256,
+      "raw": 1257,
       "stderr": 7,
       "sourceLabel": "Seedance 1.5 Pro"
     },
@@ -719,7 +719,7 @@
     {
       "modelId": "sora-2-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1367,
+      "raw": 1368,
       "stderr": 7,
       "sourceLabel": "Sora 2 Pro"
     },
@@ -740,8 +740,8 @@
     {
       "modelId": "seedance-2-0",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1483,
-      "stderr": 8,
+      "raw": 1480,
+      "stderr": 7,
       "sourceLabel": "Dreamina Seedance 2.0 (720p)"
     },
     {
@@ -803,7 +803,7 @@
     {
       "modelId": "hailuo-2-3",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1205,
+      "raw": 1206,
       "stderr": 6,
       "sourceLabel": "Hailuo 2.3"
     },
@@ -894,8 +894,8 @@
     {
       "modelId": "seedance-2-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1479,
-      "stderr": 8,
+      "raw": 1487,
+      "stderr": 7,
       "sourceLabel": "Dreamina Seedance 2.5 (720p)"
     },
     {
@@ -922,7 +922,7 @@
     {
       "modelId": "wan-2-6",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1324,
+      "raw": 1325,
       "stderr": 7,
       "sourceLabel": "Wan 2.6"
     },
@@ -950,7 +950,7 @@
     {
       "modelId": "veo-3-fast-audio",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1347,
+      "raw": 1348,
       "stderr": 11,
       "sourceLabel": "Veo 3 Fast (Audio)"
     },
@@ -999,8 +999,8 @@
     {
       "modelId": "flux-3-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1491,
-      "stderr": 17,
+      "raw": 1456,
+      "stderr": 8,
       "sourceLabel": "FLUX 3 Video"
     },
     {
@@ -1186,7 +1186,7 @@
     {
       "modelId": "veo-3-1",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1363,
+      "raw": 1364,
       "stderr": 14,
       "sourceLabel": "Veo 3.1 (Audio)"
     },
@@ -1203,6 +1203,13 @@
       "raw": 1145,
       "stderr": 15,
       "sourceLabel": "Kling 4.0"
+    },
+    {
+      "modelId": "kling-4-0",
+      "benchmarkId": "arena-text-to-video",
+      "raw": 1505,
+      "stderr": 16,
+      "sourceLabel": "kling-4.0-20261103"
     },
     {
       "modelId": "kling-4-0",
@@ -1228,7 +1235,7 @@
     {
       "modelId": "skyreels-v4",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1459,
+      "raw": 1458,
       "stderr": 18,
       "sourceLabel": "SkyReels V4"
     },
@@ -1242,28 +1249,28 @@
     {
       "modelId": "runway-gen-4-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1223,
+      "raw": 1224,
       "stderr": 8,
       "sourceLabel": "Runway Gen-4.5"
     },
     {
       "modelId": "kandinsky-5-0-video-lite",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1113,
+      "raw": 1112,
       "stderr": 18,
       "sourceLabel": "Kandinsky 5.0 Video Lite"
     },
     {
       "modelId": "kandinsky-5-0-video-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1175,
-      "stderr": 21,
+      "raw": 1173,
+      "stderr": 20,
       "sourceLabel": "Kandinsky 5.0 Video Pro"
     },
     {
       "modelId": "pixverse-v5-6",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1238,
+      "raw": 1236,
       "stderr": 10,
       "sourceLabel": "PixVerse V5.6"
     },
@@ -1305,28 +1312,28 @@
     {
       "modelId": "gemini-omni-flash",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1509,
+      "raw": 1511,
       "stderr": 8,
       "sourceLabel": "gemini-omni-flash"
     },
     {
       "modelId": "grok-imagine-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1341,
+      "raw": 1340,
       "stderr": 6,
       "sourceLabel": "Grok Imagine Video (720p)"
     },
     {
       "modelId": "muse-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1457,
+      "raw": 1458,
       "stderr": 15,
       "sourceLabel": "Muse Video"
     },
     {
       "modelId": "p-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1206,
+      "raw": 1207,
       "stderr": 16,
       "sourceLabel": "P-Video"
     },
@@ -1370,7 +1377,7 @@
       "name": "OpenRouter",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/models",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-01",
       "caveat": "Used as a catalog of where a model can be called and on what terms, not as a source of scores. Prices and availability are the router’s at the date read and move often. Listing here is not an endorsement of the router over the vendor’s own API."
     },
     {
@@ -1378,7 +1385,7 @@
       "name": "Hugging Face",
       "publisher": "Hugging Face",
       "url": "https://huggingface.co",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-01",
       "caveat": "Parameter counts are read from the weights files of the model’s repository (safetensors metadata). Only open-weight models have one; a closed model’s size is undisclosed, not estimated."
     }
   ]
