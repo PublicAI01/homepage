@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:46:47.583Z",
+  "generatedAt": "2026-12-03T19:14:37.935Z",
   "benchmarks": [
     {
       "id": "aa-text-to-image",
@@ -7,7 +7,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "retrievedAt": "2026-12-02",
+      "retrievedAt": "2026-12-03",
       "metric": "elo",
       "logo": "/model-index/logos/aa-text-to-image.ico",
       "category": "Text-to-image",
@@ -23,7 +23,7 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/text-to-image",
-      "retrievedAt": "2026-12-02",
+      "retrievedAt": "2026-12-03",
       "snapshot": "Nov 29, 2026 — across 88 models",
       "metric": "elo",
       "category": "Text-to-image",
@@ -39,7 +39,7 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/image-edit",
-      "retrievedAt": "2026-12-02",
+      "retrievedAt": "2026-12-03",
       "snapshot": "Nov 29, 2026 — across 65 models",
       "metric": "elo",
       "category": "Image editing",
@@ -667,6 +667,16 @@
       }
     },
     { "id": "dreamina-3-1", "name": "Dreamina 3.1", "org": "Other" },
+    {
+      "id": "flux-3-1-image-fast",
+      "name": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs"
+    },
+    {
+      "id": "flux-3-1-image-quality",
+      "name": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs"
+    },
     {
       "id": "stable-diffusion-3-5-large",
       "name": "Stable Diffusion 3.5 Large",
@@ -2208,6 +2218,20 @@
       "sourceLabel": "Dreamina 3.1"
     },
     {
+      "modelId": "flux-3-1-image-fast",
+      "benchmarkId": "aa-text-to-image",
+      "raw": 1184,
+      "stderr": 12,
+      "sourceLabel": "FLUX 3.1 Image (Fast)"
+    },
+    {
+      "modelId": "flux-3-1-image-quality",
+      "benchmarkId": "aa-text-to-image",
+      "raw": 1185,
+      "stderr": 12,
+      "sourceLabel": "FLUX 3.1 Image (Quality)"
+    },
+    {
       "modelId": "stable-diffusion-3-5-large",
       "benchmarkId": "arena-text-to-image",
       "raw": 938,
@@ -2751,7 +2775,7 @@
       "name": "OpenRouter",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/models",
-      "retrievedAt": "2026-12-02",
+      "retrievedAt": "2026-12-03",
       "caveat": "Used as a catalog of where a model can be called and on what terms, not as a source of scores. Prices and availability are the router’s at the date read and move often. Listing here is not an endorsement of the router over the vendor’s own API."
     },
     {
@@ -2759,7 +2783,7 @@
       "name": "Hugging Face",
       "publisher": "Hugging Face",
       "url": "https://huggingface.co",
-      "retrievedAt": "2026-12-02",
+      "retrievedAt": "2026-12-03",
       "caveat": "Parameter counts are read from the weights files of the model’s repository (safetensors metadata). Only open-weight models have one; a closed model’s size is undisclosed, not estimated."
     }
   ]
