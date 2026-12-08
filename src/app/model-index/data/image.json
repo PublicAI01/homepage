@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:57:21.894Z",
+  "generatedAt": "2026-12-08T17:31:02.248Z",
   "benchmarks": [
     {
       "id": "aa-text-to-image",
@@ -968,7 +968,7 @@
     {
       "modelId": "ming-image-0-1-design",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1000,
+      "raw": 999,
       "stderr": 9,
       "sourceLabel": "Ming-Image-0.1-Design"
     },
@@ -996,8 +996,8 @@
     {
       "modelId": "flux-1-dev",
       "benchmarkId": "aa-text-to-image",
-      "raw": 808,
-      "stderr": 29,
+      "raw": 806,
+      "stderr": 28,
       "sourceLabel": "FLUX.1 [dev]"
     },
     {
@@ -1024,14 +1024,14 @@
     {
       "modelId": "flux-1-krea-dev",
       "benchmarkId": "aa-text-to-image",
-      "raw": 871,
+      "raw": 868,
       "stderr": 25,
       "sourceLabel": "FLUX.1 Krea [dev]"
     },
     {
       "modelId": "hidream-o1-image-dev",
       "benchmarkId": "aa-text-to-image",
-      "raw": 806,
+      "raw": 805,
       "stderr": 18,
       "sourceLabel": "HiDream-O1-Image-Dev"
     },
@@ -1052,8 +1052,8 @@
     {
       "modelId": "flux-1-kontext-max",
       "benchmarkId": "aa-text-to-image",
-      "raw": 931,
-      "stderr": 12,
+      "raw": 930,
+      "stderr": 11,
       "sourceLabel": "FLUX.1 Kontext [max]"
     },
     {
@@ -1073,7 +1073,7 @@
     {
       "modelId": "flux-1-kontext-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 927,
+      "raw": 925,
       "stderr": 15,
       "sourceLabel": "FLUX.1 Kontext [pro]"
     },
@@ -1094,7 +1094,7 @@
     {
       "modelId": "flux-1-schnell",
       "benchmarkId": "aa-text-to-image",
-      "raw": 742,
+      "raw": 744,
       "stderr": 18,
       "sourceLabel": "FLUX.1 [schnell]"
     },
@@ -1122,7 +1122,7 @@
     {
       "modelId": "gpt-image-1-mini",
       "benchmarkId": "aa-text-to-image",
-      "raw": 943,
+      "raw": 942,
       "stderr": 15,
       "sourceLabel": "GPT Image 1 Mini (medium)"
     },
@@ -1199,8 +1199,8 @@
     {
       "modelId": "flux1-1-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 872,
-      "stderr": 17,
+      "raw": 873,
+      "stderr": 16,
       "sourceLabel": "FLUX1.1 [pro]"
     },
     {
@@ -1213,7 +1213,7 @@
     {
       "modelId": "flux1-1-pro-ultra",
       "benchmarkId": "aa-text-to-image",
-      "raw": 855,
+      "raw": 856,
       "stderr": 16,
       "sourceLabel": "FLUX1.1 [pro] Ultra"
     },
@@ -1256,7 +1256,7 @@
       "modelId": "gpt-image-1-5",
       "benchmarkId": "aa-text-to-image",
       "raw": 1123,
-      "stderr": 11,
+      "stderr": 10,
       "sourceLabel": "GPT Image 1.5 (high)"
     },
     {
@@ -1290,7 +1290,7 @@
     {
       "modelId": "cosmos3-super-text2image-agentic",
       "benchmarkId": "aa-text-to-image",
-      "raw": 997,
+      "raw": 996,
       "stderr": 9,
       "sourceLabel": "Cosmos3-Super-Text2Image (agentic)"
     },
@@ -1318,7 +1318,7 @@
     {
       "modelId": "nano-banana-2-lite-gemini-3-1-flash-lite-image",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1110,
+      "raw": 1109,
       "stderr": 10,
       "sourceLabel": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
     },
@@ -1367,7 +1367,7 @@
     {
       "modelId": "flux-2-klein-4b",
       "benchmarkId": "aa-text-to-image",
-      "raw": 839,
+      "raw": 838,
       "stderr": 12,
       "sourceLabel": "FLUX.2 [klein] 4B"
     },
@@ -1409,7 +1409,7 @@
     {
       "modelId": "flux-2-dev-flash",
       "benchmarkId": "aa-text-to-image",
-      "raw": 984,
+      "raw": 983,
       "stderr": 11,
       "sourceLabel": "FLUX.2 [dev] Flash"
     },
@@ -1443,7 +1443,7 @@
     {
       "modelId": "fibo-2-0",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1038,
+      "raw": 1037,
       "stderr": 11,
       "sourceLabel": "Fibo 2.0"
     },
@@ -1464,7 +1464,7 @@
     {
       "modelId": "flux-2-flex",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1026,
+      "raw": 1025,
       "stderr": 11,
       "sourceLabel": "FLUX.2 [flex]"
     },
@@ -1506,7 +1506,7 @@
     {
       "modelId": "flux-2-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1003,
+      "raw": 1004,
       "stderr": 10,
       "sourceLabel": "FLUX.2 [pro]"
     },
@@ -1548,7 +1548,7 @@
     {
       "modelId": "grok-imagine-image-2-0",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1168,
+      "raw": 1167,
       "stderr": 12,
       "sourceLabel": "Grok Imagine Image 2.0"
     },
@@ -1583,7 +1583,7 @@
     {
       "modelId": "qwen-image-2-0-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1032,
+      "raw": 1033,
       "stderr": 11,
       "sourceLabel": "Qwen Image 2.0 Pro (2026-04-22)"
     },
@@ -1604,7 +1604,7 @@
     {
       "modelId": "qwen-image-2-0",
       "benchmarkId": "aa-text-to-image",
-      "raw": 989,
+      "raw": 990,
       "stderr": 14,
       "sourceLabel": "Qwen Image 2.0 (2026-03-03)"
     },
@@ -1625,7 +1625,7 @@
     {
       "modelId": "krea-2-medium",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1012,
+      "raw": 1013,
       "stderr": 9,
       "sourceLabel": "Krea 2 Medium"
     },
@@ -1681,7 +1681,7 @@
     {
       "modelId": "nano-banana-2-1",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1173,
+      "raw": 1172,
       "stderr": 11,
       "sourceLabel": "Nano Banana 2.1"
     },
@@ -1751,7 +1751,7 @@
     {
       "modelId": "nano-banana-gemini-2-5-flash-image",
       "benchmarkId": "aa-text-to-image",
-      "raw": 987,
+      "raw": 988,
       "stderr": 11,
       "sourceLabel": "Nano Banana (Gemini 2.5 Flash Image)"
     },
@@ -1800,7 +1800,7 @@
     {
       "modelId": "gpt-image-2-5-sunburst",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1228,
+      "raw": 1227,
       "stderr": 10,
       "sourceLabel": "GPT Image 2.5 Sunburst (max)"
     },
@@ -1821,7 +1821,7 @@
     {
       "modelId": "mai-image-2-5",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1117,
+      "raw": 1116,
       "stderr": 10,
       "sourceLabel": "MAI-Image-2.5"
     },
@@ -1842,7 +1842,7 @@
     {
       "modelId": "mai-image-2-5-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1116,
+      "raw": 1115,
       "stderr": 9,
       "sourceLabel": "MAI-Image-2.5-Pro"
     },
@@ -1863,7 +1863,7 @@
     {
       "modelId": "gpt-image-2-6-flare",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1227,
+      "raw": 1228,
       "stderr": 12,
       "sourceLabel": "GPT Image 2.6 Flare (max)"
     },
@@ -1891,7 +1891,7 @@
     {
       "modelId": "gpt-image-2-6-sunburst",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1265,
+      "raw": 1266,
       "stderr": 14,
       "sourceLabel": "GPT Image 2.6 Sunburst (max)"
     },
@@ -1912,7 +1912,7 @@
     {
       "modelId": "mai-image-2-6",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1166,
+      "raw": 1167,
       "stderr": 11,
       "sourceLabel": "MAI-Image-2.6"
     },
@@ -2067,7 +2067,7 @@
       "modelId": "flux-3-image",
       "benchmarkId": "aa-text-to-image",
       "raw": 1114,
-      "stderr": 12,
+      "stderr": 11,
       "sourceLabel": "FLUX 3 Image"
     },
     {
@@ -2108,7 +2108,7 @@
     {
       "modelId": "hunyuan-image-3-0",
       "benchmarkId": "aa-text-to-image",
-      "raw": 991,
+      "raw": 992,
       "stderr": 14,
       "sourceLabel": "HunyuanImage 3.0 (Tencent Cloud)"
     },
@@ -2122,7 +2122,7 @@
     {
       "modelId": "hunyuan-image-3-0-instruct",
       "benchmarkId": "aa-text-to-image",
-      "raw": 983,
+      "raw": 984,
       "stderr": 11,
       "sourceLabel": "HunyuanImage 3.0 Instruct"
     },
@@ -2150,7 +2150,7 @@
     {
       "modelId": "kling-image-3-0-omni",
       "benchmarkId": "aa-text-to-image",
-      "raw": 926,
+      "raw": 925,
       "stderr": 15,
       "sourceLabel": "Kling Image 3.0 Omni"
     },
@@ -2213,21 +2213,21 @@
     {
       "modelId": "dreamina-3-1",
       "benchmarkId": "aa-text-to-image",
-      "raw": 928,
+      "raw": 927,
       "stderr": 15,
       "sourceLabel": "Dreamina 3.1"
     },
     {
       "modelId": "flux-3-1-image-fast",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1183,
+      "raw": 1184,
       "stderr": 12,
       "sourceLabel": "FLUX 3.1 Image (Fast)"
     },
     {
       "modelId": "flux-3-1-image-quality",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1185,
+      "raw": 1183,
       "stderr": 12,
       "sourceLabel": "FLUX 3.1 Image (Quality)"
     },
@@ -2248,7 +2248,7 @@
     {
       "modelId": "ideogram-4-0-fast",
       "benchmarkId": "aa-text-to-image",
-      "raw": 983,
+      "raw": 984,
       "stderr": 11,
       "sourceLabel": "Ideogram 4.0 Fast (Quality)"
     },
@@ -2283,7 +2283,7 @@
     {
       "modelId": "kling-image-4-0",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1179,
+      "raw": 1177,
       "stderr": 12,
       "sourceLabel": "Kling Image 4.0"
     },
@@ -2381,7 +2381,7 @@
     {
       "modelId": "seedream-4-5",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1030,
+      "raw": 1032,
       "stderr": 11,
       "sourceLabel": "Seedream 4.5"
     },
@@ -2402,8 +2402,8 @@
     {
       "modelId": "ideogram-4-6",
       "benchmarkId": "aa-text-to-image",
-      "raw": 983,
-      "stderr": 13,
+      "raw": 982,
+      "stderr": 12,
       "sourceLabel": "Ideogram 4.6 (High)"
     },
     {
@@ -2430,7 +2430,7 @@
     {
       "modelId": "seedream-5-0-pro",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1103,
+      "raw": 1102,
       "stderr": 10,
       "sourceLabel": "Seedream 5.0 Pro"
     },
@@ -2472,7 +2472,7 @@
     {
       "modelId": "bagel",
       "benchmarkId": "aa-text-to-image",
-      "raw": 609,
+      "raw": 608,
       "stderr": 30,
       "sourceLabel": "Bagel"
     },
@@ -2493,14 +2493,14 @@
     {
       "modelId": "z-image-base",
       "benchmarkId": "aa-text-to-image",
-      "raw": 892,
+      "raw": 893,
       "stderr": 15,
       "sourceLabel": "Z-Image Base"
     },
     {
       "modelId": "canva-craft",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1154,
+      "raw": 1155,
       "stderr": 12,
       "sourceLabel": "Canva Craft"
     },
@@ -2542,7 +2542,7 @@
     {
       "modelId": "ernie-image-turbo",
       "benchmarkId": "aa-text-to-image",
-      "raw": 914,
+      "raw": 913,
       "stderr": 10,
       "sourceLabel": "ERNIE Image Turbo"
     },
@@ -2556,7 +2556,7 @@
     {
       "modelId": "lucid-origin-fast",
       "benchmarkId": "aa-text-to-image",
-      "raw": 865,
+      "raw": 864,
       "stderr": 16,
       "sourceLabel": "Lucid Origin Fast"
     },
@@ -2577,15 +2577,15 @@
     {
       "modelId": "luma-photon-flash",
       "benchmarkId": "aa-text-to-image",
-      "raw": 773,
+      "raw": 772,
       "stderr": 20,
       "sourceLabel": "Luma Photon Flash"
     },
     {
       "modelId": "glm-image",
       "benchmarkId": "aa-text-to-image",
-      "raw": 888,
-      "stderr": 16,
+      "raw": 887,
+      "stderr": 15,
       "sourceLabel": "GLM-Image"
     },
     {
@@ -2626,7 +2626,7 @@
     {
       "modelId": "grok-imagine-image-quality",
       "benchmarkId": "aa-text-to-image",
-      "raw": 1050,
+      "raw": 1051,
       "stderr": 9,
       "sourceLabel": "grok-imagine-image-quality"
     },
@@ -2675,7 +2675,7 @@
     {
       "modelId": "p-image",
       "benchmarkId": "aa-text-to-image",
-      "raw": 890,
+      "raw": 889,
       "stderr": 16,
       "sourceLabel": "P-Image"
     },
@@ -2689,14 +2689,14 @@
     {
       "modelId": "qwen-image-plus",
       "benchmarkId": "aa-text-to-image",
-      "raw": 958,
+      "raw": 959,
       "stderr": 14,
       "sourceLabel": "Qwen Image Plus 2601"
     },
     {
       "modelId": "qwen-image",
       "benchmarkId": "aa-text-to-image",
-      "raw": 911,
+      "raw": 910,
       "stderr": 15,
       "sourceLabel": "Qwen Image"
     },
@@ -2710,7 +2710,7 @@
     {
       "modelId": "z-image-turbo",
       "benchmarkId": "aa-text-to-image",
-      "raw": 936,
+      "raw": 935,
       "stderr": 11,
       "sourceLabel": "Z-Image Turbo"
     },
@@ -2738,7 +2738,7 @@
     {
       "modelId": "luma-photon",
       "benchmarkId": "aa-text-to-image",
-      "raw": 835,
+      "raw": 834,
       "stderr": 17,
       "sourceLabel": "Luma Photon"
     },
