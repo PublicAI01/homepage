@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:06:19.245Z",
+  "generatedAt": "2026-12-09T19:45:34.129Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -327,6 +327,7 @@
         }
       }
     },
+    { "id": "agnes-video-3-0", "name": "Agnes Video 3.0", "org": "Other" },
     { "id": "boreal-h3", "name": "Boreal H3", "org": "Other" },
     {
       "id": "veo-3-fast-audio",
@@ -951,6 +952,13 @@
       "raw": 1337,
       "stderr": 7,
       "sourceLabel": "Wan 2.7"
+    },
+    {
+      "modelId": "agnes-video-3-0",
+      "benchmarkId": "aa-text-to-video",
+      "raw": 1178,
+      "stderr": 13,
+      "sourceLabel": "Agnes Video 3.0 Preview"
     },
     {
       "modelId": "boreal-h3",
