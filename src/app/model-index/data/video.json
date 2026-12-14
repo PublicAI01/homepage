@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:41:11.234Z",
+  "generatedAt": "2026-12-14T23:58:10.316Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -7,7 +7,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-13",
+      "retrievedAt": "2026-12-14",
       "metric": "elo",
       "logo": "/model-index/logos/aa-text-to-video.ico",
       "category": "Text-to-video",
@@ -23,7 +23,7 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-13",
+      "retrievedAt": "2026-12-14",
       "snapshot": "Nov 30, 2026 — across 51 models",
       "metric": "elo",
       "category": "Text-to-video",
@@ -39,7 +39,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-      "retrievedAt": "2026-12-13",
+      "retrievedAt": "2026-12-14",
       "metric": "elo",
       "logo": "/model-index/logos/aa-image-to-video.ico",
       "category": "Image-to-video",
@@ -473,6 +473,7 @@
         "official": { "name": "xAI API", "url": "https://docs.x.ai" }
       }
     },
+    { "id": "happywan", "name": "HappyWan", "org": "Other" },
     {
       "id": "muse-video",
       "name": "Muse Video",
@@ -1340,14 +1341,14 @@
     {
       "modelId": "kung-fu-santa",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1170,
+      "raw": 1209,
       "stderr": 13,
       "sourceLabel": "Kung Fu Santa Preview"
     },
     {
       "modelId": "kung-fu-santa",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1175,
+      "raw": 1186,
       "stderr": 13,
       "sourceLabel": "Kung Fu Santa Preview"
     },
@@ -1357,6 +1358,20 @@
       "raw": 1340,
       "stderr": 6,
       "sourceLabel": "Grok Imagine Video (720p)"
+    },
+    {
+      "modelId": "happywan",
+      "benchmarkId": "aa-text-to-video",
+      "raw": 1197,
+      "stderr": 15,
+      "sourceLabel": "HappyWan"
+    },
+    {
+      "modelId": "happywan",
+      "benchmarkId": "aa-image-to-video",
+      "raw": 1186,
+      "stderr": 16,
+      "sourceLabel": "HappyWan"
     },
     {
       "modelId": "muse-video",
@@ -1412,7 +1427,7 @@
       "name": "OpenRouter",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/models",
-      "retrievedAt": "2026-12-13",
+      "retrievedAt": "2026-12-14",
       "caveat": "Used as a catalog of where a model can be called and on what terms, not as a source of scores. Prices and availability are the router’s at the date read and move often. Listing here is not an endorsement of the router over the vendor’s own API."
     },
     {
@@ -1420,7 +1435,7 @@
       "name": "Hugging Face",
       "publisher": "Hugging Face",
       "url": "https://huggingface.co",
-      "retrievedAt": "2026-12-13",
+      "retrievedAt": "2026-12-14",
       "caveat": "Parameter counts are read from the weights files of the model’s repository (safetensors metadata). Only open-weight models have one; a closed model’s size is undisclosed, not estimated."
     }
   ]
