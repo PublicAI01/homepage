@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:42:36.338Z",
+  "generatedAt": "2026-12-17T12:09:30.803Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -7,7 +7,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-16",
+      "retrievedAt": "2026-12-17",
       "metric": "elo",
       "logo": "/model-index/logos/aa-text-to-video.ico",
       "category": "Text-to-video",
@@ -23,8 +23,8 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-16",
-      "snapshot": "Nov 30, 2026 — across 51 models",
+      "retrievedAt": "2026-12-17",
+      "snapshot": "Dec 16, 2026 — across 52 models",
       "metric": "elo",
       "category": "Text-to-video",
       "domain": "Text-to-video",
@@ -39,7 +39,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-      "retrievedAt": "2026-12-16",
+      "retrievedAt": "2026-12-17",
       "metric": "elo",
       "logo": "/model-index/logos/aa-image-to-video.ico",
       "category": "Image-to-video",
@@ -527,7 +527,7 @@
     {
       "modelId": "hailuo-02-standard",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1181,
+      "raw": 1182,
       "stderr": 12,
       "sourceLabel": "Hailuo 02 Standard"
     },
@@ -562,8 +562,8 @@
     {
       "modelId": "happyhorse-1-0",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1428,
-      "stderr": 12,
+      "raw": 1429,
+      "stderr": 13,
       "sourceLabel": "HappyHorse 1.0"
     },
     {
@@ -625,7 +625,7 @@
     {
       "modelId": "gemini-omni-flash-1-1",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1514,
+      "raw": 1513,
       "stderr": 15,
       "sourceLabel": "Gemini Omni 1.1 Flash"
     },
@@ -660,8 +660,8 @@
     {
       "modelId": "gemini-omni-flash-1-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1541,
-      "stderr": 8,
+      "raw": 1539,
+      "stderr": 9,
       "sourceLabel": "Gemini Omni 1.2 Flash"
     },
     {
@@ -695,8 +695,8 @@
     {
       "modelId": "grok-imagine-video-1-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1487,
-      "stderr": 19,
+      "raw": 1488,
+      "stderr": 18,
       "sourceLabel": "Grok Imagine Video 1.5"
     },
     {
@@ -750,6 +750,13 @@
     },
     {
       "modelId": "muse-video-2",
+      "benchmarkId": "arena-text-to-video",
+      "raw": 1595,
+      "stderr": 32,
+      "sourceLabel": "Muse Video 2"
+    },
+    {
+      "modelId": "muse-video-2",
       "benchmarkId": "aa-image-to-video",
       "raw": 1185,
       "stderr": 13,
@@ -780,7 +787,7 @@
       "modelId": "luma-ray2",
       "benchmarkId": "arena-text-to-video",
       "raw": 1066,
-      "stderr": 17,
+      "stderr": 18,
       "sourceLabel": "Luma Ray2"
     },
     {
@@ -807,7 +814,7 @@
     {
       "modelId": "sora-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1342,
+      "raw": 1343,
       "stderr": 6,
       "sourceLabel": "Sora 2"
     },
@@ -828,7 +835,7 @@
     {
       "modelId": "pika-2-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1009,
+      "raw": 1010,
       "stderr": 15,
       "sourceLabel": "Pika 2.2"
     },
@@ -919,8 +926,8 @@
     {
       "modelId": "kling-2-5-turbo",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1219,
-      "stderr": 17,
+      "raw": 1220,
+      "stderr": 18,
       "sourceLabel": "Kling 2.5 Turbo (1080p)"
     },
     {
@@ -947,8 +954,8 @@
     {
       "modelId": "seedance-2-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1487,
-      "stderr": 7,
+      "raw": 1486,
+      "stderr": 8,
       "sourceLabel": "Dreamina Seedance 2.5 (720p)"
     },
     {
@@ -968,7 +975,7 @@
     {
       "modelId": "kling-2-6-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1216,
+      "raw": 1217,
       "stderr": 7,
       "sourceLabel": "Kling 2.6 Pro"
     },
@@ -989,7 +996,7 @@
     {
       "modelId": "wan2-7",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1337,
+      "raw": 1338,
       "stderr": 7,
       "sourceLabel": "Wan 2.7"
     },
@@ -1059,8 +1066,8 @@
     {
       "modelId": "flux-3-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1456,
-      "stderr": 8,
+      "raw": 1457,
+      "stderr": 9,
       "sourceLabel": "FLUX 3 Video"
     },
     {
@@ -1101,7 +1108,7 @@
     {
       "modelId": "minimax-h3",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1456,
+      "raw": 1455,
       "stderr": 8,
       "sourceLabel": "MiniMax H3"
     },
@@ -1169,14 +1176,14 @@
     {
       "modelId": "luma-ray3",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1206,
+      "raw": 1207,
       "stderr": 22,
       "sourceLabel": "Luma Ray3"
     },
     {
       "modelId": "veo-3-audio",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1340,
+      "raw": 1341,
       "stderr": 13,
       "sourceLabel": "Veo 3 (Audio)"
     },
@@ -1281,7 +1288,7 @@
     {
       "modelId": "kling-4-0",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1505,
+      "raw": 1507,
       "stderr": 16,
       "sourceLabel": "kling-4.0-20261103"
     },
@@ -1330,7 +1337,7 @@
     {
       "modelId": "kandinsky-5-0-video-lite",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1112,
+      "raw": 1113,
       "stderr": 18,
       "sourceLabel": "Kandinsky 5.0 Video Lite"
     },
@@ -1402,12 +1409,12 @@
       "benchmarkId": "arena-text-to-video",
       "raw": 1511,
       "stderr": 8,
-      "sourceLabel": "gemini-omni-flash"
+      "sourceLabel": "Gemini Omni Flash"
     },
     {
       "modelId": "grok-imagine-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1340,
+      "raw": 1343,
       "stderr": 6,
       "sourceLabel": "Grok Imagine Video (720p)"
     },
@@ -1428,7 +1435,7 @@
     {
       "modelId": "muse-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1458,
+      "raw": 1457,
       "stderr": 15,
       "sourceLabel": "Muse Video"
     },
@@ -1442,7 +1449,7 @@
     {
       "modelId": "sora",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1069,
+      "raw": 1070,
       "stderr": 16,
       "sourceLabel": "Sora"
     },
@@ -1479,7 +1486,7 @@
       "name": "OpenRouter",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/models",
-      "retrievedAt": "2026-12-16",
+      "retrievedAt": "2026-12-17",
       "caveat": "Used as a catalog of where a model can be called and on what terms, not as a source of scores. Prices and availability are the router’s at the date read and move often. Listing here is not an endorsement of the router over the vendor’s own API."
     },
     {
@@ -1487,7 +1494,7 @@
       "name": "Hugging Face",
       "publisher": "Hugging Face",
       "url": "https://huggingface.co",
-      "retrievedAt": "2026-12-16",
+      "retrievedAt": "2026-12-17",
       "caveat": "Parameter counts are read from the weights files of the model’s repository (safetensors metadata). Only open-weight models have one; a closed model’s size is undisclosed, not estimated."
     }
   ]
