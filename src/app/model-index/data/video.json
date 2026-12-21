@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:54:07.736Z",
+  "generatedAt": "2026-12-21T23:58:06.104Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -72,11 +72,6 @@
           "url": "https://platform.minimax.io/docs"
         }
       }
-    },
-    {
-      "id": "hidream-o1-video-1-0",
-      "name": "HiDream O1 Video 1.0",
-      "org": "HiDream"
     },
     {
       "id": "hidream-o1-video-1-1",
@@ -530,13 +525,6 @@
       "raw": 1182,
       "stderr": 12,
       "sourceLabel": "Hailuo 02 Standard"
-    },
-    {
-      "modelId": "hidream-o1-video-1-0",
-      "benchmarkId": "aa-image-to-video",
-      "raw": 1101,
-      "stderr": 12,
-      "sourceLabel": "HiDream-O1-Video-1.0"
     },
     {
       "modelId": "hidream-o1-video-1-1",
