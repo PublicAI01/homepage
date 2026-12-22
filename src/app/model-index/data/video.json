@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:58:06.104Z",
+  "generatedAt": "2026-12-22T13:14:52.548Z",
   "benchmarks": [
     {
       "id": "aa-text-to-video",
@@ -7,7 +7,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-21",
+      "retrievedAt": "2026-12-22",
       "metric": "elo",
       "logo": "/model-index/logos/aa-text-to-video.ico",
       "category": "Text-to-video",
@@ -23,8 +23,8 @@
       "publisher": "LMArena",
       "independent": true,
       "url": "https://arena.ai/leaderboard/text-to-video",
-      "retrievedAt": "2026-12-21",
-      "snapshot": "Dec 16, 2026 — across 52 models",
+      "retrievedAt": "2026-12-22",
+      "snapshot": "Dec 21, 2026 — across 52 models",
       "metric": "elo",
       "category": "Text-to-video",
       "domain": "Text-to-video",
@@ -39,7 +39,7 @@
       "publisher": "Artificial Analysis",
       "independent": true,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-      "retrievedAt": "2026-12-21",
+      "retrievedAt": "2026-12-22",
       "metric": "elo",
       "logo": "/model-index/logos/aa-image-to-video.ico",
       "category": "Image-to-video",
@@ -522,21 +522,21 @@
     {
       "modelId": "hailuo-02-standard",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1182,
+      "raw": 1181,
       "stderr": 12,
       "sourceLabel": "Hailuo 02 Standard"
     },
     {
       "modelId": "hidream-o1-video-1-1",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1125,
+      "raw": 1126,
       "stderr": 12,
       "sourceLabel": "HiDream-O1-Video-1.1"
     },
     {
       "modelId": "bach-1-0-pro",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1151,
+      "raw": 1150,
       "stderr": 13,
       "sourceLabel": "Bach 1.0 Pro"
     },
@@ -564,7 +564,7 @@
     {
       "modelId": "heygen-video-1",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1146,
+      "raw": 1145,
       "stderr": 11,
       "sourceLabel": "HeyGen Video 1"
     },
@@ -606,7 +606,7 @@
     {
       "modelId": "gemini-omni-flash-1-1",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1120,
+      "raw": 1119,
       "stderr": 11,
       "sourceLabel": "Gemini Omni Flash 1.1"
     },
@@ -627,7 +627,7 @@
     {
       "modelId": "happyhorse-1-1",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1044,
+      "raw": 1045,
       "stderr": 11,
       "sourceLabel": "HappyHorse-1.1"
     },
@@ -662,7 +662,7 @@
     {
       "modelId": "grok-imagine-video-1-5-lite",
       "benchmarkId": "aa-text-to-video",
-      "raw": 987,
+      "raw": 986,
       "stderr": 11,
       "sourceLabel": "Grok Imagine Video 1.5 Lite"
     },
@@ -683,14 +683,14 @@
     {
       "modelId": "grok-imagine-video-1-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1488,
+      "raw": 1487,
       "stderr": 18,
       "sourceLabel": "Grok Imagine Video 1.5"
     },
     {
       "modelId": "grok-imagine-video-1-5",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1043,
+      "raw": 1042,
       "stderr": 12,
       "sourceLabel": "Grok Imagine Video 1.5"
     },
@@ -718,14 +718,14 @@
     {
       "modelId": "magi-2",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1149,
+      "raw": 1148,
       "stderr": 12,
       "sourceLabel": "MAGI-2"
     },
     {
       "modelId": "magi-2",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1156,
+      "raw": 1155,
       "stderr": 12,
       "sourceLabel": "MAGI-2"
     },
@@ -739,8 +739,8 @@
     {
       "modelId": "muse-video-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1595,
-      "stderr": 32,
+      "raw": 1612,
+      "stderr": 23,
       "sourceLabel": "Muse Video 2"
     },
     {
@@ -753,7 +753,7 @@
     {
       "modelId": "p-video-2-pro",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1126,
+      "raw": 1124,
       "stderr": 12,
       "sourceLabel": "P-Video-2-Pro"
     },
@@ -761,13 +761,13 @@
       "modelId": "p-video-2-pro",
       "benchmarkId": "aa-image-to-video",
       "raw": 1114,
-      "stderr": 13,
+      "stderr": 12,
       "sourceLabel": "P-Video-2-Pro"
     },
     {
       "modelId": "sora-2-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1368,
+      "raw": 1367,
       "stderr": 7,
       "sourceLabel": "Sora 2 Pro"
     },
@@ -781,14 +781,14 @@
     {
       "modelId": "seedance-2-0",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1135,
+      "raw": 1136,
       "stderr": 11,
       "sourceLabel": "Dreamina Seedance 2.0"
     },
     {
       "modelId": "seedance-2-0",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1480,
+      "raw": 1479,
       "stderr": 7,
       "sourceLabel": "Dreamina Seedance 2.0 (720p)"
     },
@@ -802,7 +802,7 @@
     {
       "modelId": "sora-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1343,
+      "raw": 1342,
       "stderr": 6,
       "sourceLabel": "Sora 2"
     },
@@ -810,7 +810,7 @@
       "modelId": "veo-2",
       "benchmarkId": "arena-text-to-video",
       "raw": 1165,
-      "stderr": 16,
+      "stderr": 17,
       "sourceLabel": "Veo 2"
     },
     {
@@ -823,8 +823,8 @@
     {
       "modelId": "pika-2-2",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1010,
-      "stderr": 15,
+      "raw": 1009,
+      "stderr": 16,
       "sourceLabel": "Pika 2.2"
     },
     {
@@ -837,14 +837,14 @@
     {
       "modelId": "ltx-2-3-fast",
       "benchmarkId": "aa-text-to-video",
-      "raw": 826,
+      "raw": 827,
       "stderr": 13,
       "sourceLabel": "LTX-2.3 Fast"
     },
     {
       "modelId": "ltx-2-3-fast",
       "benchmarkId": "aa-image-to-video",
-      "raw": 828,
+      "raw": 827,
       "stderr": 14,
       "sourceLabel": "LTX-2.3 Fast"
     },
@@ -879,14 +879,14 @@
     {
       "modelId": "agnes-video-2-5",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1097,
+      "raw": 1098,
       "stderr": 13,
       "sourceLabel": "Agnes-Video-2.5"
     },
     {
       "modelId": "ltx-2-5-fast",
       "benchmarkId": "aa-text-to-video",
-      "raw": 932,
+      "raw": 933,
       "stderr": 12,
       "sourceLabel": "LTX-2.5 Fast"
     },
@@ -914,7 +914,7 @@
     {
       "modelId": "kling-2-5-turbo",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1220,
+      "raw": 1219,
       "stderr": 18,
       "sourceLabel": "Kling 2.5 Turbo (1080p)"
     },
@@ -942,7 +942,7 @@
     {
       "modelId": "seedance-2-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1486,
+      "raw": 1487,
       "stderr": 8,
       "sourceLabel": "Dreamina Seedance 2.5 (720p)"
     },
@@ -963,7 +963,7 @@
     {
       "modelId": "kling-2-6-pro",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1217,
+      "raw": 1216,
       "stderr": 7,
       "sourceLabel": "Kling 2.6 Pro"
     },
@@ -991,14 +991,14 @@
     {
       "modelId": "agnes-video-3-0",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1174,
+      "raw": 1173,
       "stderr": 12,
       "sourceLabel": "Agnes Video 3.0 Preview"
     },
     {
       "modelId": "boreal-h3",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1141,
+      "raw": 1140,
       "stderr": 13,
       "sourceLabel": "Boreal-H3"
     },
@@ -1012,21 +1012,21 @@
     {
       "modelId": "pika-h3-flex",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1119,
+      "raw": 1118,
       "stderr": 11,
       "sourceLabel": "Pika H3 Flex"
     },
     {
       "modelId": "pika-h3-flex",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1112,
+      "raw": 1111,
       "stderr": 12,
       "sourceLabel": "Pika H3 Flex"
     },
     {
       "modelId": "flux-3",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1135,
+      "raw": 1134,
       "stderr": 11,
       "sourceLabel": "FLUX 3"
     },
@@ -1047,15 +1047,15 @@
     {
       "modelId": "flux-3-max",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1065,
+      "raw": 1066,
       "stderr": 12,
       "sourceLabel": "FLUX 3 Max"
     },
     {
       "modelId": "flux-3-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1457,
-      "stderr": 9,
+      "raw": 1458,
+      "stderr": 8,
       "sourceLabel": "FLUX 3 Video"
     },
     {
@@ -1082,7 +1082,7 @@
     {
       "modelId": "minimax-h3-max",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1115,
+      "raw": 1114,
       "stderr": 12,
       "sourceLabel": "MiniMax H3 Max"
     },
@@ -1096,7 +1096,7 @@
     {
       "modelId": "minimax-h3",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1455,
+      "raw": 1453,
       "stderr": 8,
       "sourceLabel": "MiniMax H3"
     },
@@ -1164,14 +1164,14 @@
     {
       "modelId": "luma-ray3",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1207,
+      "raw": 1206,
       "stderr": 22,
       "sourceLabel": "Luma Ray3"
     },
     {
       "modelId": "veo-3-audio",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1341,
+      "raw": 1339,
       "stderr": 13,
       "sourceLabel": "Veo 3 (Audio)"
     },
@@ -1221,13 +1221,13 @@
       "modelId": "flux-3-1-quality",
       "benchmarkId": "aa-text-to-video",
       "raw": 1095,
-      "stderr": 15,
+      "stderr": 14,
       "sourceLabel": "FLUX 3.1 (Quality)"
     },
     {
       "modelId": "flux-3-1-quality",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1063,
+      "raw": 1064,
       "stderr": 15,
       "sourceLabel": "FLUX 3.1 (Quality)"
     },
@@ -1248,7 +1248,7 @@
     {
       "modelId": "veo-3-1",
       "benchmarkId": "aa-text-to-video",
-      "raw": 962,
+      "raw": 961,
       "stderr": 12,
       "sourceLabel": "Veo 3.1"
     },
@@ -1269,7 +1269,7 @@
     {
       "modelId": "kling-4-0",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1143,
+      "raw": 1142,
       "stderr": 13,
       "sourceLabel": "Kling 4.0"
     },
@@ -1283,8 +1283,8 @@
     {
       "modelId": "kling-4-0",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1137,
-      "stderr": 14,
+      "raw": 1136,
+      "stderr": 13,
       "sourceLabel": "Kling 4.0"
     },
     {
@@ -1304,7 +1304,7 @@
     {
       "modelId": "skyreels-v4",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1458,
+      "raw": 1457,
       "stderr": 18,
       "sourceLabel": "SkyReels V4"
     },
@@ -1318,14 +1318,14 @@
     {
       "modelId": "runway-gen-4-5",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1224,
+      "raw": 1223,
       "stderr": 8,
       "sourceLabel": "Runway Gen-4.5"
     },
     {
       "modelId": "kandinsky-5-0-video-lite",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1113,
+      "raw": 1112,
       "stderr": 18,
       "sourceLabel": "Kandinsky 5.0 Video Lite"
     },
@@ -1353,14 +1353,14 @@
     {
       "modelId": "pixverse-v6-max",
       "benchmarkId": "aa-image-to-video",
-      "raw": 1050,
+      "raw": 1049,
       "stderr": 13,
       "sourceLabel": "PixVerse V6 Max"
     },
     {
       "modelId": "pixverse-v6",
       "benchmarkId": "aa-text-to-video",
-      "raw": 973,
+      "raw": 972,
       "stderr": 13,
       "sourceLabel": "PixVerse V6"
     },
@@ -1374,7 +1374,7 @@
     {
       "modelId": "pixverse-v7",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1209,
+      "raw": 1208,
       "stderr": 13,
       "sourceLabel": "PixVerse V7"
     },
@@ -1388,7 +1388,7 @@
     {
       "modelId": "boreal",
       "benchmarkId": "aa-text-to-video",
-      "raw": 823,
+      "raw": 824,
       "stderr": 14,
       "sourceLabel": "Boreal"
     },
@@ -1402,7 +1402,7 @@
     {
       "modelId": "grok-imagine-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1343,
+      "raw": 1340,
       "stderr": 6,
       "sourceLabel": "Grok Imagine Video (720p)"
     },
@@ -1430,21 +1430,21 @@
     {
       "modelId": "p-video",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1207,
+      "raw": 1208,
       "stderr": 16,
       "sourceLabel": "P-Video"
     },
     {
       "modelId": "sora",
       "benchmarkId": "arena-text-to-video",
-      "raw": 1070,
+      "raw": 1069,
       "stderr": 16,
       "sourceLabel": "Sora"
     },
     {
       "modelId": "utopai-x",
       "benchmarkId": "aa-text-to-video",
-      "raw": 1171,
+      "raw": 1172,
       "stderr": 11,
       "sourceLabel": "Utopai X"
     },
@@ -1474,7 +1474,7 @@
       "name": "OpenRouter",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/models",
-      "retrievedAt": "2026-12-21",
+      "retrievedAt": "2026-12-22",
       "caveat": "Used as a catalog of where a model can be called and on what terms, not as a source of scores. Prices and availability are the router’s at the date read and move often. Listing here is not an endorsement of the router over the vendor’s own API."
     },
     {
@@ -1482,7 +1482,7 @@
       "name": "Hugging Face",
       "publisher": "Hugging Face",
       "url": "https://huggingface.co",
-      "retrievedAt": "2026-12-21",
+      "retrievedAt": "2026-12-22",
       "caveat": "Parameter counts are read from the weights files of the model’s repository (safetensors metadata). Only open-weight models have one; a closed model’s size is undisclosed, not estimated."
     }
   ]
