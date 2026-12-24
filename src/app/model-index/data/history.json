@@ -519726,7 +519726,7 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T13:00:48.498Z",
+      "generatedAt": "2026-12-24T22:24:00.968Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -524404,6 +524404,13 @@
           "rank": null,
           "covered": 1
         },
+        "startlux-decision-v1-1-0-8b-instant": {
+          "name": "StartLux-Decision v1.1 0.8B Instant",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "qwen3-5-0-8b-decision-model": {
           "name": "Qwen3.5-0.8B Decision Model",
           "org": "Alibaba",
@@ -524572,6 +524579,13 @@
           "rank": null,
           "covered": 1
         },
+        "gs1-27b": {
+          "name": "GS1 27B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "lightdecision-1-27b": {
           "name": "LightDecision-1 27B",
           "org": "Other",
@@ -524596,6 +524610,13 @@
         "d1a-on-gemma-4-e2b": {
           "name": "D1A on Gemma 4 E2B",
           "org": "Google",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "gs1-2b": {
+          "name": "GS1 2B",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -524978,6 +524999,13 @@
           "rank": null,
           "covered": 1
         },
+        "nirnaya-flash-1-0": {
+          "name": "Nirnaya Flash 1.0",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "groundhog-1": {
           "name": "Groundhog 1",
           "org": "Other",
@@ -525153,6 +525181,13 @@
           "rank": null,
           "covered": 1
         },
+        "startlux-decision-v1-1-2b-instant": {
+          "name": "StartLux-Decision v1.1 2B Instant",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "classone-qwen-3-5-4b-v1-1": {
           "name": "ClassOne Qwen 3.5 4B v1.1",
           "org": "Alibaba",
@@ -525163,6 +525198,13 @@
         "opencodereasoning-nemotron-1-1-32b": {
           "name": "OpenCodeReasoning Nemotron 1.1 32B",
           "org": "NVIDIA",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "startlux-decision-v1-1-4b-instant": {
+          "name": "StartLux-Decision v1.1 4B Instant",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -525184,6 +525226,13 @@
         "jeff-1-1-qwen-4b": {
           "name": "Jeff 1.1 Qwen 4B",
           "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "startlux-decision-v1-1-9b-instant": {
+          "name": "StartLux-Decision v1.1 9B Instant",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -525218,6 +525267,13 @@
         },
         "jeff-1-1-medium": {
           "name": "Jeff 1.1 Medium",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "openjev-1-1": {
+          "name": "OpenJev 1.1",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -525344,6 +525400,13 @@
         },
         "cerno-4b-v1-3": {
           "name": "Cerno 4B v1.3",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "verdin-4b-v1-3": {
+          "name": "Verdin-4B v1.3",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -525540,6 +525603,20 @@
         },
         "decision-4b-v1-6": {
           "name": "Decision 4B v1.6",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "onejev1-6-4b": {
+          "name": "OneJev1.6 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "onejev1-6-9b": {
+          "name": "OneJev1.6 9B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -525758,6 +525835,13 @@
         "internlm2-chat-20b": {
           "name": "Internlm2 Chat 20B",
           "org": "InternLM",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "nexus-smalldecision-26b-a4b-v2-0": {
+          "name": "Nexus SmallDecision 26B A4B v2.0",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -526063,6 +526147,13 @@
           "rank": null,
           "covered": 1
         },
+        "drex-v2-0": {
+          "name": "Drex v2.0",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "fugu-ultra-v2": {
           "name": "Fugu Ultra V2",
           "org": "Sakana AI",
@@ -526100,6 +526191,13 @@
         },
         "purplemist-mini-2-0": {
           "name": "PurpleMIST Mini 2.0",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "openjev-2": {
+          "name": "OpenJev 2",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -526497,6 +526595,13 @@
           "rank": null,
           "covered": 1
         },
+        "flyai-decision-27b": {
+          "name": "FlyAI Decision 27B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "torchcast-decision-27b": {
           "name": "Torchcast Decision 27B",
           "org": "Other",
@@ -526588,6 +526693,13 @@
           "rank": null,
           "covered": 1
         },
+        "saif-2b-r3": {
+          "name": "Saif 2B r3",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "granite-3-2-2b-instruct": {
           "name": "Granite 3.2 2B Instruct",
           "org": "IBM",
@@ -526625,6 +526737,13 @@
         },
         "decision-2b": {
           "name": "Decision 2B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "lp-decision-2b": {
+          "name": "LP Decision 2B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -526784,6 +526903,13 @@
           "rank": null,
           "covered": 1
         },
+        "saif-4b-r3": {
+          "name": "Saif 4B r3",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "smaug-llama-3-70b-instruct": {
           "name": "Smaug Llama 3 70B Instruct",
           "org": "Abacus.AI",
@@ -526828,6 +526954,13 @@
         },
         "bespoke-nimble-9b-v3": {
           "name": "Bespoke Nimble 9B v3",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "saif-9b-r3": {
+          "name": "Saif 9B r3",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -527078,6 +527211,13 @@
           "rank": null,
           "covered": 1
         },
+        "anyjev-tacitus-31b": {
+          "name": "AnyJev Tacitus 31B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "copernicus-31b": {
           "name": "Copernicus 31B",
           "org": "Other",
@@ -527193,6 +527333,13 @@
         "lev-350m": {
           "name": "Lev 350M",
           "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "qwen4-35b-a3b-decision": {
+          "name": "Qwen4 35B A3B Decision",
+          "org": "Alibaba",
           "index": null,
           "rank": null,
           "covered": 1
@@ -527435,6 +527582,13 @@
           "rank": null,
           "covered": 1
         },
+        "boole-4b": {
+          "name": "Boole 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "coco-decision-4b": {
           "name": "CoCo Decision 4B",
           "org": "Other",
@@ -527477,8 +527631,22 @@
           "rank": null,
           "covered": 1
         },
+        "flyai-decision-4b-loop": {
+          "name": "FlyAI Decision 4B Loop",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "lg-decision-4b": {
           "name": "Lg Decision 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "lp-decision-4b": {
+          "name": "LP Decision 4B",
           "org": "Other",
           "index": null,
           "rank": null,

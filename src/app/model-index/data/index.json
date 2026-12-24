@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:00:48.498Z",
+  "generatedAt": "2026-12-24T22:24:00.968Z",
   "benchmarks": [
     {
       "id": "lmarena",
@@ -2388,6 +2388,12 @@
       "size": { "paramsB": 0.8, "source": "name" }
     },
     {
+      "id": "startlux-decision-v1-1-0-8b-instant",
+      "name": "StartLux-Decision v1.1 0.8B Instant",
+      "org": "Other",
+      "size": { "paramsB": 0.8, "source": "name" }
+    },
+    {
       "id": "lightonocr-3-0-8b",
       "name": "LightOnOCR 3 0.8B",
       "org": "Other",
@@ -2626,6 +2632,12 @@
       "size": { "paramsB": 27, "source": "name" }
     },
     {
+      "id": "gs1-27b",
+      "name": "GS1 27B",
+      "org": "Other",
+      "size": { "paramsB": 27, "source": "name" }
+    },
+    {
       "id": "lightdecision-1-27b",
       "name": "LightDecision-1 27B",
       "org": "Other",
@@ -2653,6 +2665,12 @@
           "url": "https://ai.google.dev/gemini-api/docs"
         }
       }
+    },
+    {
+      "id": "gs1-2b",
+      "name": "GS1 2B",
+      "org": "Other",
+      "size": { "paramsB": 2, "source": "name" }
     },
     {
       "id": "llama-3-3-nemotron-super-49b-v1",
@@ -3041,6 +3059,7 @@
       "name": "Perplexity Hydra 1 Flash",
       "org": "Other"
     },
+    { "id": "nirnaya-flash-1-0", "name": "Nirnaya Flash 1.0", "org": "Other" },
     {
       "id": "gemini-1-0-pro",
       "name": "Gemini 1.0 Pro",
@@ -3201,6 +3220,12 @@
       }
     },
     {
+      "id": "startlux-decision-v1-1-2b-instant",
+      "name": "StartLux-Decision v1.1 2B Instant",
+      "org": "Other",
+      "size": { "paramsB": 2, "source": "name" }
+    },
+    {
       "id": "gemma-1-1-2b-it",
       "name": "Gemma 1.1 2B IT",
       "org": "Google",
@@ -3232,6 +3257,12 @@
         "official": { "name": "NVIDIA NIM", "url": "https://build.nvidia.com" }
       },
       "size": { "paramsB": 32, "source": "name" }
+    },
+    {
+      "id": "startlux-decision-v1-1-4b-instant",
+      "name": "StartLux-Decision v1.1 4B Instant",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
     },
     {
       "id": "torchcast-decision-4b-v1-1",
@@ -3274,6 +3305,12 @@
         }
       },
       "size": { "paramsB": 7, "source": "name" }
+    },
+    {
+      "id": "startlux-decision-v1-1-9b-instant",
+      "name": "StartLux-Decision v1.1 9B Instant",
+      "org": "Other",
+      "size": { "paramsB": 9, "source": "name" }
     },
     { "id": "apodex-1-1", "name": "Apodex 1.1", "org": "Apodex" },
     { "id": "arsenelupin-v1-1", "name": "ArseneLupin v1.1", "org": "Other" },
@@ -3325,6 +3362,7 @@
         }
       }
     },
+    { "id": "openjev-1-1", "name": "OpenJev 1.1", "org": "Other" },
     { "id": "subq-snap-1-1", "name": "SubQ Snap 1.1", "org": "Other" },
     {
       "id": "aleria-judge-1-1-1",
@@ -3433,6 +3471,12 @@
     {
       "id": "cerno-4b-v1-3",
       "name": "Cerno 4B v1.3",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
+      "id": "verdin-4b-v1-3",
+      "name": "Verdin-4B v1.3",
       "org": "Other",
       "size": { "paramsB": 4, "source": "name" }
     },
@@ -3847,6 +3891,18 @@
       "name": "Decision 4B v1.6",
       "org": "Other",
       "size": { "paramsB": 4, "source": "name" }
+    },
+    {
+      "id": "onejev1-6-4b",
+      "name": "OneJev1.6 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
+      "id": "onejev1-6-9b",
+      "name": "OneJev1.6 9B",
+      "org": "Other",
+      "size": { "paramsB": 9, "source": "name" }
     },
     {
       "id": "jamba-1-6-large",
@@ -4569,6 +4625,12 @@
       "size": { "paramsB": 250, "source": "name" }
     },
     {
+      "id": "nexus-smalldecision-26b-a4b-v2-0",
+      "name": "Nexus SmallDecision 26B A4B v2.0",
+      "org": "Other",
+      "size": { "paramsB": 26, "activeB": 4, "source": "name" }
+    },
+    {
       "id": "decision-2-0-vega-27b",
       "name": "Decision 2.0 Vega 27B",
       "org": "Other",
@@ -5130,6 +5192,7 @@
         }
       }
     },
+    { "id": "drex-v2-0", "name": "Drex v2.0", "org": "Other" },
     { "id": "k-exaone-2-0", "name": "K-EXAONE 2.0", "org": "LG AI Research" },
     {
       "id": "gemini-2-0-flash",
@@ -5456,6 +5519,7 @@
     },
     { "id": "surya-ocr-2", "name": "Surya OCR 2", "org": "Other" },
     { "id": "unlimited-ocr-2", "name": "Unlimited OCR 2", "org": "Other" },
+    { "id": "openjev-2", "name": "OpenJev 2", "org": "Other" },
     { "id": "ovisocr2", "name": "OvisOCR2", "org": "Other" },
     {
       "id": "palm-2",
@@ -6512,8 +6576,8 @@
           "id": "google/gemma-4-26b-a4b-it",
           "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
           "contextLength": 262144,
-          "inputPerM": 0.075,
-          "outputPerM": 0.225,
+          "inputPerM": 0.064,
+          "outputPerM": 0.191,
           "listedAt": "2026-04-03",
           "modalities": ["image", "text", "video"]
         },
@@ -6737,6 +6801,12 @@
       "size": { "paramsB": 27, "source": "name" }
     },
     {
+      "id": "flyai-decision-27b",
+      "name": "FlyAI Decision 27B",
+      "org": "Other",
+      "size": { "paramsB": 27, "source": "name" }
+    },
+    {
       "id": "torchcast-decision-27b",
       "name": "Torchcast Decision 27B",
       "org": "Other",
@@ -6824,6 +6894,12 @@
           "url": "https://www.ibm.com/granite"
         }
       },
+      "size": { "paramsB": 2, "source": "name" }
+    },
+    {
+      "id": "saif-2b-r3",
+      "name": "Saif 2B r3",
+      "org": "Other",
       "size": { "paramsB": 2, "source": "name" }
     },
     {
@@ -6923,6 +6999,12 @@
     {
       "id": "decision-2b",
       "name": "Decision 2B",
+      "org": "Other",
+      "size": { "paramsB": 2, "source": "name" }
+    },
+    {
+      "id": "lp-decision-2b",
+      "name": "LP Decision 2B",
       "org": "Other",
       "size": { "paramsB": 2, "source": "name" }
     },
@@ -7379,6 +7461,12 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "saif-4b-r3",
+      "name": "Saif 4B r3",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "nvidia-nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
       "org": "NVIDIA",
@@ -7597,6 +7685,12 @@
     {
       "id": "bespoke-nimble-9b-v3",
       "name": "Bespoke Nimble 9B v3",
+      "org": "Other",
+      "size": { "paramsB": 9, "source": "name" }
+    },
+    {
+      "id": "saif-9b-r3",
+      "name": "Saif 9B r3",
       "org": "Other",
       "size": { "paramsB": 9, "source": "name" }
     },
@@ -8334,8 +8428,8 @@
           "id": "minimax/minimax-m3.1-flash",
           "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
           "contextLength": 1048576,
-          "inputPerM": 0.15,
-          "outputPerM": 0.6,
+          "inputPerM": 0.075,
+          "outputPerM": 0.3,
           "listedAt": "2026-10-19",
           "modalities": ["text", "image", "video"]
         },
@@ -9467,6 +9561,12 @@
       "size": { "paramsB": 31, "source": "name" }
     },
     {
+      "id": "anyjev-tacitus-31b",
+      "name": "AnyJev Tacitus 31B",
+      "org": "Other",
+      "size": { "paramsB": 31, "source": "name" }
+    },
+    {
       "id": "copernicus-31b",
       "name": "Copernicus 31B",
       "org": "Other",
@@ -9653,6 +9753,18 @@
       }
     },
     { "id": "lev-350m", "name": "Lev 350M", "org": "Other" },
+    {
+      "id": "qwen4-35b-a3b-decision",
+      "name": "Qwen4 35B A3B Decision",
+      "org": "Alibaba",
+      "access": {
+        "official": {
+          "name": "Alibaba Cloud Model Studio",
+          "url": "https://www.alibabacloud.com/help/en/model-studio"
+        }
+      },
+      "size": { "paramsB": 35, "activeB": 3, "source": "name" }
+    },
     {
       "id": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
@@ -11191,6 +11303,12 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "boole-4b",
+      "name": "Boole 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "coco-decision-4b",
       "name": "CoCo Decision 4B",
       "org": "Other",
@@ -11227,8 +11345,20 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "flyai-decision-4b-loop",
+      "name": "FlyAI Decision 4B Loop",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "lg-decision-4b",
       "name": "Lg Decision 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
+      "id": "lp-decision-4b",
+      "name": "LP Decision 4B",
       "org": "Other",
       "size": { "paramsB": 4, "source": "name" }
     },
@@ -11932,8 +12062,8 @@
           "id": "z-ai/glm-5.3",
           "url": "https://openrouter.ai/z-ai/glm-5.3",
           "contextLength": 1048576,
-          "inputPerM": 0.077,
-          "outputPerM": 1.554,
+          "inputPerM": 0.45,
+          "outputPerM": 2,
           "listedAt": "2026-08-18",
           "modalities": ["text"]
         },
@@ -13562,25 +13692,11 @@
       "name": "Inkling Small",
       "org": "Thinking Machines",
       "access": {
-        "openrouter": {
-          "id": "thinkingmachines/inkling-small",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-small",
-          "contextLength": 524288,
-          "inputPerM": 0.45,
-          "outputPerM": 1.2,
-          "listedAt": "2026-07-30",
-          "modalities": ["text", "image", "audio"]
-        },
-        "weights": {
-          "huggingFaceId": "thinkingmachines/Inkling-Small",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-Small"
-        },
         "official": {
           "name": "Thinking Machines",
           "url": "https://thinkingmachines.ai"
         }
-      },
-      "size": { "paramsB": 266, "source": "huggingface" }
+      }
     },
     { "id": "instinct", "name": "Instinct", "org": "Other" },
     { "id": "jade", "name": "JADE", "org": "Other" },
@@ -14589,6 +14705,18 @@
       "sourceLabel": "Deem 0.8B v1"
     },
     {
+      "modelId": "startlux-decision-v1-1-0-8b-instant",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 33.1,
+      "sourceLabel": "StartLux-Decision v1.1 0.8B Instant"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-0-8b-instant",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 95.4,
+      "sourceLabel": "StartLux-Decision v1.1 0.8B Instant"
+    },
+    {
       "modelId": "lightonocr-3-0-8b",
       "benchmarkId": "parsebench",
       "raw": 74.56,
@@ -15222,6 +15350,18 @@
       "sourceLabel": "T-Decision-1-27B"
     },
     {
+      "modelId": "gs1-27b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 66.7,
+      "sourceLabel": "GS1-27B"
+    },
+    {
+      "modelId": "gs1-27b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 89.7,
+      "sourceLabel": "GS1-27B"
+    },
+    {
       "modelId": "lightdecision-1-27b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 59.1,
@@ -15268,6 +15408,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 82.1,
       "sourceLabel": "D1A on Gemma 4 E2B"
+    },
+    {
+      "modelId": "gs1-2b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 33.6,
+      "sourceLabel": "GS1-2B"
+    },
+    {
+      "modelId": "gs1-2b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 80.4,
+      "sourceLabel": "GS1-2B"
     },
     {
       "modelId": "llama-3-3-nemotron-super-49b-v1",
@@ -16477,6 +16629,18 @@
       "sourceLabel": "Perplexity Hydra 1 Flash"
     },
     {
+      "modelId": "nirnaya-flash-1-0",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 50.8,
+      "sourceLabel": "Nirnaya Flash 1.0"
+    },
+    {
+      "modelId": "nirnaya-flash-1-0",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 96.2,
+      "sourceLabel": "Nirnaya Flash 1.0"
+    },
+    {
       "modelId": "gemini-1-0-pro",
       "benchmarkId": "vals-legal_bench",
       "raw": 70.25,
@@ -17232,6 +17396,18 @@
       "sourceLabel": "ClassOne Gemma 4 E2B v1.1"
     },
     {
+      "modelId": "startlux-decision-v1-1-2b-instant",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 40.8,
+      "sourceLabel": "StartLux-Decision v1.1 2B Instant"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-2b-instant",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 97.4,
+      "sourceLabel": "StartLux-Decision v1.1 2B Instant"
+    },
+    {
       "modelId": "gemma-1-1-2b-it",
       "benchmarkId": "lmarena",
       "raw": 1117,
@@ -17255,6 +17431,18 @@
       "benchmarkId": "livecodebench",
       "raw": 66.8,
       "sourceLabel": "OpenCodeReasoning-Nemotron-1.1-32B"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-4b-instant",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 52.6,
+      "sourceLabel": "StartLux-Decision v1.1 4B Instant"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-4b-instant",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 97.2,
+      "sourceLabel": "StartLux-Decision v1.1 4B Instant"
     },
     {
       "modelId": "torchcast-decision-4b-v1-1",
@@ -17304,6 +17492,18 @@
       "raw": 1183,
       "stderr": 6,
       "sourceLabel": "Gemma 1.1 7B IT"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-9b-instant",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 56.1,
+      "sourceLabel": "StartLux-Decision v1.1 9B Instant"
+    },
+    {
+      "modelId": "startlux-decision-v1-1-9b-instant",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 95.5,
+      "sourceLabel": "StartLux-Decision v1.1 9B Instant"
     },
     {
       "modelId": "apodex-1-1",
@@ -17651,6 +17851,18 @@
       "benchmarkId": "enkrypt-insecure-code",
       "raw": 19.1,
       "sourceLabel": "muse-spark-1.1"
+    },
+    {
+      "modelId": "openjev-1-1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 66.1,
+      "sourceLabel": "OpenJev 1.1"
+    },
+    {
+      "modelId": "openjev-1-1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 97.1,
+      "sourceLabel": "OpenJev 1.1"
     },
     {
       "modelId": "subq-snap-1-1",
@@ -18305,6 +18517,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 94,
       "sourceLabel": "Cerno 4B v1.3"
+    },
+    {
+      "modelId": "verdin-4b-v1-3",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 43.2,
+      "sourceLabel": "Verdin-4B v1.3"
+    },
+    {
+      "modelId": "verdin-4b-v1-3",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 97.5,
+      "sourceLabel": "Verdin-4B v1.3"
     },
     {
       "modelId": "bobcat-1-3",
@@ -19637,6 +19861,30 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 82.1,
       "sourceLabel": "Decision 4B v1.6"
+    },
+    {
+      "modelId": "onejev1-6-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 41.2,
+      "sourceLabel": "OneJev1.6-4B"
+    },
+    {
+      "modelId": "onejev1-6-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 91.6,
+      "sourceLabel": "OneJev1.6-4B"
+    },
+    {
+      "modelId": "onejev1-6-9b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 43.9,
+      "sourceLabel": "OneJev1.6-9B"
+    },
+    {
+      "modelId": "onejev1-6-9b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 96.3,
+      "sourceLabel": "OneJev1.6-9B"
     },
     {
       "modelId": "jamba-1-6-large",
@@ -21703,6 +21951,18 @@
       "sourceLabel": "Solar Open2 250B"
     },
     {
+      "modelId": "nexus-smalldecision-26b-a4b-v2-0",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 60.6,
+      "sourceLabel": "Nexus SmallDecision 26B A4B v2.0"
+    },
+    {
+      "modelId": "nexus-smalldecision-26b-a4b-v2-0",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85.7,
+      "sourceLabel": "Nexus SmallDecision 26B A4B v2.0"
+    },
+    {
       "modelId": "decision-2-0-vega-27b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 60.4,
@@ -23564,6 +23824,18 @@
       "sourceLabel": "Dola Seed 2.0 Pro"
     },
     {
+      "modelId": "drex-v2-0",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 48,
+      "sourceLabel": "Drex v2.0"
+    },
+    {
+      "modelId": "drex-v2-0",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 94.4,
+      "sourceLabel": "Drex v2.0"
+    },
+    {
       "modelId": "k-exaone-2-0",
       "benchmarkId": "aa-gdpval",
       "raw": 821,
@@ -25140,6 +25412,18 @@
       "benchmarkId": "parsebench-visual-grounding",
       "raw": 73.2,
       "sourceLabel": "Unlimited-OCR-2"
+    },
+    {
+      "modelId": "openjev-2",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 59.2,
+      "sourceLabel": "OpenJev 2"
+    },
+    {
+      "modelId": "openjev-2",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85.6,
+      "sourceLabel": "OpenJev 2"
     },
     {
       "modelId": "ovisocr2",
@@ -29744,6 +30028,18 @@
       "sourceLabel": "Darwin-27B-RSI-Decision"
     },
     {
+      "modelId": "flyai-decision-27b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 68.2,
+      "sourceLabel": "FlyAI Decision 27B"
+    },
+    {
+      "modelId": "flyai-decision-27b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 92.7,
+      "sourceLabel": "FlyAI Decision 27B"
+    },
+    {
       "modelId": "torchcast-decision-27b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 70.4,
@@ -29941,6 +30237,18 @@
       "benchmarkId": "enkrypt-insecure-code",
       "raw": 30.2,
       "sourceLabel": "granite-3.0-2b-instruct"
+    },
+    {
+      "modelId": "saif-2b-r3",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 49.2,
+      "sourceLabel": "Saif 2B r3"
+    },
+    {
+      "modelId": "saif-2b-r3",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85.7,
+      "sourceLabel": "Saif 2B r3"
     },
     {
       "modelId": "granite-3-1-2b-instruct",
@@ -30228,6 +30536,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 86.8,
       "sourceLabel": "Decision 2B"
+    },
+    {
+      "modelId": "lp-decision-2b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 49,
+      "sourceLabel": "LP-Decision-2B"
+    },
+    {
+      "modelId": "lp-decision-2b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 86.6,
+      "sourceLabel": "LP-Decision-2B"
     },
     {
       "modelId": "tractus-decision-2b",
@@ -31230,6 +31550,18 @@
       "sourceLabel": "Qwen3-Reranker-4B"
     },
     {
+      "modelId": "saif-4b-r3",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 60.8,
+      "sourceLabel": "Saif 4B r3"
+    },
+    {
+      "modelId": "saif-4b-r3",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 79.6,
+      "sourceLabel": "Saif 4B r3"
+    },
+    {
       "modelId": "nvidia-nemotron-3-ultra-550b-a55b",
       "benchmarkId": "lmarena",
       "raw": 1426,
@@ -32134,6 +32466,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 77,
       "sourceLabel": "Bespoke Nimble 9B v3"
+    },
+    {
+      "modelId": "saif-9b-r3",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 62.6,
+      "sourceLabel": "Saif 9B r3"
+    },
+    {
+      "modelId": "saif-9b-r3",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 84.1,
+      "sourceLabel": "Saif 9B r3"
     },
     {
       "modelId": "qwen3-coder-next",
@@ -40710,6 +41054,18 @@
       "sourceLabel": "Sieve-31B-v4"
     },
     {
+      "modelId": "anyjev-tacitus-31b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 67.8,
+      "sourceLabel": "AnyJev-Tacitus-31B"
+    },
+    {
+      "modelId": "anyjev-tacitus-31b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 99.2,
+      "sourceLabel": "AnyJev-Tacitus-31B"
+    },
+    {
       "modelId": "copernicus-31b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 72,
@@ -41036,6 +41392,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 81.9,
       "sourceLabel": "lev-350m"
+    },
+    {
+      "modelId": "qwen4-35b-a3b-decision",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 55,
+      "sourceLabel": "Qwen4-35B-A3B-Decision"
+    },
+    {
+      "modelId": "qwen4-35b-a3b-decision",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 88.6,
+      "sourceLabel": "Qwen4-35B-A3B-Decision"
     },
     {
       "modelId": "qwen4-35b-a3b",
@@ -50099,6 +50467,18 @@
       "sourceLabel": "blink-4b"
     },
     {
+      "modelId": "boole-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 49.6,
+      "sourceLabel": "Boole-4B"
+    },
+    {
+      "modelId": "boole-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 89.6,
+      "sourceLabel": "Boole-4B"
+    },
+    {
       "modelId": "coco-decision-4b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 32.7,
@@ -50171,6 +50551,18 @@
       "sourceLabel": "FlyAI Decision 4B"
     },
     {
+      "modelId": "flyai-decision-4b-loop",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 52.3,
+      "sourceLabel": "FlyAI Decision 4B Loop"
+    },
+    {
+      "modelId": "flyai-decision-4b-loop",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 82.7,
+      "sourceLabel": "FlyAI Decision 4B Loop"
+    },
+    {
       "modelId": "lg-decision-4b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 41.6,
@@ -50181,6 +50573,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 63.5,
       "sourceLabel": "lg-decision-4B"
+    },
+    {
+      "modelId": "lp-decision-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 58.9,
+      "sourceLabel": "LP-Decision-4B"
+    },
+    {
+      "modelId": "lp-decision-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 86.8,
+      "sourceLabel": "LP-Decision-4B"
     },
     {
       "modelId": "sensenova-decision-4b",
