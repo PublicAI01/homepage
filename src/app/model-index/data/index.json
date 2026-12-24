@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:28:56.986Z",
+  "generatedAt": "2026-12-24T13:00:48.498Z",
   "benchmarks": [
     {
       "id": "lmarena",
@@ -1605,7 +1605,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Reasoning",
@@ -1621,7 +1621,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Reasoning",
@@ -1637,7 +1637,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Agents",
@@ -1653,7 +1653,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Professional",
@@ -1669,7 +1669,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "index",
       "category": "Core abilities",
@@ -1685,7 +1685,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Coding",
@@ -1701,7 +1701,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Coding",
@@ -1717,7 +1717,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Coding",
@@ -1733,7 +1733,7 @@
       "publisher": "DataCamp",
       "independent": true,
       "url": "https://www.datacamp.com/blog/gpt-6-astra-vs-claude-fable-5-1",
-      "retrievedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
       "publishedAt": "2026-09-05",
       "metric": "percent",
       "category": "Coding",
@@ -2274,6 +2274,11 @@
       "size": { "paramsB": 7, "source": "name" }
     },
     {
+      "id": "cuereflex-e4b-v0-4",
+      "name": "CueReflex-E4B v0.4",
+      "org": "Other"
+    },
+    {
       "id": "iota-decide-4b-v0-4",
       "name": "Iota Decide 4B V0.4",
       "org": "Other",
@@ -2410,6 +2415,12 @@
           "url": "https://www.alibabacloud.com/help/en/model-studio"
         }
       },
+      "size": { "paramsB": 0.8, "source": "name" }
+    },
+    {
+      "id": "tractus-decision-0-8b",
+      "name": "Tractus Decision 0.8B",
+      "org": "Other",
       "size": { "paramsB": 0.8, "source": "name" }
     },
     {
@@ -2615,8 +2626,20 @@
       "size": { "paramsB": 27, "source": "name" }
     },
     {
+      "id": "lightdecision-1-27b",
+      "name": "LightDecision-1 27B",
+      "org": "Other",
+      "size": { "paramsB": 27, "source": "name" }
+    },
+    {
       "id": "ubiagent-meteor-v1-0-27b",
       "name": "UbiAgent Meteor v1.0 27B",
+      "org": "Other",
+      "size": { "paramsB": 27, "source": "name" }
+    },
+    {
+      "id": "singvl-s1-27b",
+      "name": "SingVL S1 27B",
       "org": "Other",
       "size": { "paramsB": 27, "source": "name" }
     },
@@ -2737,8 +2760,20 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "gs1-4b",
+      "name": "GS1 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "kahn1-4b",
       "name": "Kahn1 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
+      "id": "lightdecision-1-4b",
+      "name": "LightDecision-1 4B",
       "org": "Other",
       "size": { "paramsB": 4, "source": "name" }
     },
@@ -2835,6 +2870,12 @@
       "size": { "paramsB": 9, "source": "name" }
     },
     {
+      "id": "gs1-9b",
+      "name": "GS1 9B",
+      "org": "Other",
+      "size": { "paramsB": 9, "source": "name" }
+    },
+    {
       "id": "ubiagent-meteor-v1-0-9b",
       "name": "UbiAgent Meteor v1.0 9B",
       "org": "Other",
@@ -2913,6 +2954,7 @@
       "name": "Minimodels Decision 1.0",
       "org": "Other"
     },
+    { "id": "qoder-decision-1", "name": "Qoder Decision 1", "org": "Other" },
     {
       "id": "deepseek-r1-hide-reasoning",
       "name": "DeepSeek R1 (hide reasoning)",
@@ -2949,6 +2991,7 @@
       },
       "size": { "paramsB": 684.5, "source": "huggingface" }
     },
+    { "id": "drex-max-v1", "name": "Drex Max v1", "org": "Other" },
     {
       "id": "ember-1",
       "name": "Ember 1",
@@ -3065,6 +3108,7 @@
         }
       }
     },
+    { "id": "mobius-1", "name": "MOBIUS 1", "org": "Other" },
     { "id": "nirnaya-turbo-1-0", "name": "Nirnaya Turbo 1.0", "org": "Other" },
     {
       "id": "o1",
@@ -3665,6 +3709,7 @@
         }
       }
     },
+    { "id": "drex-v1-5", "name": "Drex v1.5", "org": "Other" },
     {
       "id": "gemini-1-5-flash",
       "name": "Gemini 1.5 Flash",
@@ -5547,12 +5592,6 @@
     },
     { "id": "apus-reflex-v2-3", "name": "APUS Reflex V2.3", "org": "Other" },
     {
-      "id": "starlord-27b-v2-4",
-      "name": "Starlord 27B V2.4",
-      "org": "Other",
-      "size": { "paramsB": 27, "source": "name" }
-    },
-    {
       "id": "qwen3-8-2-4t-a95b",
       "name": "Qwen3.8 2.4T A95B",
       "org": "Alibaba",
@@ -6473,8 +6512,8 @@
           "id": "google/gemma-4-26b-a4b-it",
           "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
           "contextLength": 262144,
-          "inputPerM": 0.064,
-          "outputPerM": 0.191,
+          "inputPerM": 0.075,
+          "outputPerM": 0.225,
           "listedAt": "2026-04-03",
           "modalities": ["image", "text", "video"]
         },
@@ -6686,6 +6725,12 @@
       "size": { "paramsB": 27, "source": "name" }
     },
     {
+      "id": "blink-27b",
+      "name": "Blink 27B",
+      "org": "Other",
+      "size": { "paramsB": 27, "source": "name" }
+    },
+    {
       "id": "darwin-27b-rsi-decision",
       "name": "Darwin 27B RSI Decision",
       "org": "Other",
@@ -6878,6 +6923,12 @@
     {
       "id": "decision-2b",
       "name": "Decision 2B",
+      "org": "Other",
+      "size": { "paramsB": 2, "source": "name" }
+    },
+    {
+      "id": "tractus-decision-2b",
+      "name": "Tractus Decision 2B",
       "org": "Other",
       "size": { "paramsB": 2, "source": "name" }
     },
@@ -8163,8 +8214,8 @@
           "id": "meta-llama/llama-3.1-8b-instruct",
           "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
           "contextLength": 131072,
-          "inputPerM": 0.05,
-          "outputPerM": 0.08,
+          "inputPerM": 0.02,
+          "outputPerM": 0.04,
           "listedAt": "2024-07-23",
           "modalities": ["text"]
         },
@@ -11188,6 +11239,12 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "tractus-decision-4b",
+      "name": "Tractus Decision 4B",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "decisor-4b",
       "name": "Decisor 4B",
       "org": "Other",
@@ -12907,6 +12964,7 @@
       },
       "size": { "paramsB": 8, "source": "name" }
     },
+    { "id": "polyphonic-v9", "name": "Polyphonic v9", "org": "Other" },
     {
       "id": "ryotide-qwen9",
       "name": "RYOTIDE Qwen9",
@@ -12926,6 +12984,12 @@
     {
       "id": "bespoke-nimble-9b",
       "name": "Bespoke Nimble 9B",
+      "org": "Other",
+      "size": { "paramsB": 9, "source": "name" }
+    },
+    {
+      "id": "tractus-decision-9b",
+      "name": "Tractus Decision 9B",
       "org": "Other",
       "size": { "paramsB": 9, "source": "name" }
     },
@@ -14309,6 +14373,18 @@
       "sourceLabel": "Mistral-7B-Instruct-v0.3"
     },
     {
+      "modelId": "cuereflex-e4b-v0-4",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 54.7,
+      "sourceLabel": "CueReflex-E4B v0.4"
+    },
+    {
+      "modelId": "cuereflex-e4b-v0-4",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 82.1,
+      "sourceLabel": "CueReflex-E4B v0.4"
+    },
+    {
       "modelId": "iota-decide-4b-v0-4",
       "benchmarkId": "jevbench-intelligence",
       "raw": 57.3,
@@ -14650,6 +14726,18 @@
       "benchmarkId": "ifm-k2-horizon:livecodebench-v6",
       "raw": 6.6,
       "sourceLabel": "Qwen3.5-0.8B"
+    },
+    {
+      "modelId": "tractus-decision-0-8b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 23.5,
+      "sourceLabel": "Tractus-decision-0.8B"
+    },
+    {
+      "modelId": "tractus-decision-0-8b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 60.5,
+      "sourceLabel": "Tractus-decision-0.8B"
     },
     {
       "modelId": "jiwo-0-8b",
@@ -15134,6 +15222,18 @@
       "sourceLabel": "T-Decision-1-27B"
     },
     {
+      "modelId": "lightdecision-1-27b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 59.1,
+      "sourceLabel": "LightDecision-1 27B"
+    },
+    {
+      "modelId": "lightdecision-1-27b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 98.4,
+      "sourceLabel": "LightDecision-1 27B"
+    },
+    {
       "modelId": "ubiagent-meteor-v1-0-27b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 83.1,
@@ -15144,6 +15244,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 97,
       "sourceLabel": "UbiAgent Meteor v1.0 27B"
+    },
+    {
+      "modelId": "singvl-s1-27b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 71.2,
+      "sourceLabel": "SingVL S1 27B"
+    },
+    {
+      "modelId": "singvl-s1-27b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 97.1,
+      "sourceLabel": "SingVL S1 27B"
     },
     {
       "modelId": "d1a-on-gemma-4-e2b",
@@ -15345,6 +15457,18 @@
       "sourceLabel": "deck-4B v1.0"
     },
     {
+      "modelId": "gs1-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 50.6,
+      "sourceLabel": "GS1-4B"
+    },
+    {
+      "modelId": "gs1-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 86.3,
+      "sourceLabel": "GS1-4B"
+    },
+    {
       "modelId": "kahn1-4b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 39.7,
@@ -15355,6 +15479,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 83.8,
       "sourceLabel": "Kahn1 4B"
+    },
+    {
+      "modelId": "lightdecision-1-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 45.5,
+      "sourceLabel": "LightDecision-1 4B"
+    },
+    {
+      "modelId": "lightdecision-1-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85.9,
+      "sourceLabel": "LightDecision-1 4B"
     },
     {
       "modelId": "wepocketmodel1-0-4b",
@@ -15606,6 +15742,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 91.9,
       "sourceLabel": "T-Decision-1-9B"
+    },
+    {
+      "modelId": "gs1-9b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 51.1,
+      "sourceLabel": "GS1-9B"
+    },
+    {
+      "modelId": "gs1-9b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 84,
+      "sourceLabel": "GS1-9B"
     },
     {
       "modelId": "ubiagent-meteor-v1-0-9b",
@@ -15906,6 +16054,18 @@
       "sourceLabel": "Minimodels Decision 1.0"
     },
     {
+      "modelId": "qoder-decision-1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 84.2,
+      "sourceLabel": "Qoder Decision 1"
+    },
+    {
+      "modelId": "qoder-decision-1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 98.5,
+      "sourceLabel": "Qoder Decision 1"
+    },
+    {
       "modelId": "deepseek-r1-hide-reasoning",
       "benchmarkId": "helm-safety-harmbench",
       "raw": 47.9,
@@ -16099,6 +16259,18 @@
       "benchmarkId": "vectara-factual-consistency",
       "raw": 88.7,
       "sourceLabel": "deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "modelId": "drex-max-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 74.3,
+      "sourceLabel": "Drex Max v1"
+    },
+    {
+      "modelId": "drex-max-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85.6,
+      "sourceLabel": "Drex Max v1"
     },
     {
       "modelId": "ember-1",
@@ -16630,6 +16802,18 @@
       "benchmarkId": "parsebench-visual-grounding",
       "raw": 70.5,
       "sourceLabel": "MiniCPM-OCR 1.0"
+    },
+    {
+      "modelId": "mobius-1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 76.7,
+      "sourceLabel": "MOBIUS-1"
+    },
+    {
+      "modelId": "mobius-1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 96.6,
+      "sourceLabel": "MOBIUS-1"
     },
     {
       "modelId": "nirnaya-turbo-1-0",
@@ -18805,6 +18989,18 @@
       "benchmarkId": "osworld",
       "raw": 40,
       "sourceLabel": "doubao-1-5-thinking-vision-pro-250717"
+    },
+    {
+      "modelId": "drex-v1-5",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 50,
+      "sourceLabel": "Drex v1.5"
+    },
+    {
+      "modelId": "drex-v1-5",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 77.5,
+      "sourceLabel": "Drex v1.5"
     },
     {
       "modelId": "gemini-1-5-flash",
@@ -25442,18 +25638,6 @@
       "sourceLabel": "APUS-Reflex-v2.3"
     },
     {
-      "modelId": "starlord-27b-v2-4",
-      "benchmarkId": "jevbench-intelligence",
-      "raw": 84.2,
-      "sourceLabel": "Starlord-27B-v2.4"
-    },
-    {
-      "modelId": "starlord-27b-v2-4",
-      "benchmarkId": "jevbench-calibration",
-      "raw": 98.5,
-      "sourceLabel": "Starlord-27B-v2.4"
-    },
-    {
       "modelId": "qwen3-8-2-4t-a95b",
       "benchmarkId": "aa-gdpval",
       "raw": 1617,
@@ -29536,6 +29720,18 @@
       "sourceLabel": "Bev / Bonsai 27B"
     },
     {
+      "modelId": "blink-27b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 61.4,
+      "sourceLabel": "blink-27b"
+    },
+    {
+      "modelId": "blink-27b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 92.4,
+      "sourceLabel": "blink-27b"
+    },
+    {
       "modelId": "darwin-27b-rsi-decision",
       "benchmarkId": "jevbench-intelligence",
       "raw": 62.8,
@@ -30032,6 +30228,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 86.8,
       "sourceLabel": "Decision 2B"
+    },
+    {
+      "modelId": "tractus-decision-2b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 27,
+      "sourceLabel": "Tractus-decision-2B"
+    },
+    {
+      "modelId": "tractus-decision-2b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 94,
+      "sourceLabel": "Tractus-decision-2B"
     },
     {
       "modelId": "gemma-2b-it",
@@ -49987,6 +50195,18 @@
       "sourceLabel": "SenseNova Decision 4B"
     },
     {
+      "modelId": "tractus-decision-4b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 35,
+      "sourceLabel": "Tractus-decision-4B"
+    },
+    {
+      "modelId": "tractus-decision-4b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 96.9,
+      "sourceLabel": "Tractus-decision-4B"
+    },
+    {
       "modelId": "decisor-4b",
       "benchmarkId": "jevbench-intelligence",
       "raw": 39.6,
@@ -60158,6 +60378,18 @@
       "sourceLabel": "Meta-SecAlign-8B"
     },
     {
+      "modelId": "polyphonic-v9",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 16.4,
+      "sourceLabel": "Polyphonic v9"
+    },
+    {
+      "modelId": "polyphonic-v9",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 78.1,
+      "sourceLabel": "Polyphonic v9"
+    },
+    {
       "modelId": "ryotide-qwen9",
       "benchmarkId": "jevbench-intelligence",
       "raw": 27.6,
@@ -60192,6 +60424,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 69.9,
       "sourceLabel": "Bespoke Nimble 9B"
+    },
+    {
+      "modelId": "tractus-decision-9b",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 42.2,
+      "sourceLabel": "Tractus-decision-9B"
+    },
+    {
+      "modelId": "tractus-decision-9b",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 87.4,
+      "sourceLabel": "Tractus-decision-9B"
     },
     {
       "modelId": "glide-9b",

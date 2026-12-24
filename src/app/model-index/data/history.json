@@ -519726,7 +519726,7 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T04:28:56.986Z",
+      "generatedAt": "2026-12-24T13:00:48.498Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -524299,6 +524299,13 @@
           "rank": null,
           "covered": 2
         },
+        "cuereflex-e4b-v0-4": {
+          "name": "CueReflex-E4B v0.4",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "iota-decide-4b-v0-4": {
           "name": "Iota Decide 4B V0.4",
           "org": "Other",
@@ -524400,6 +524407,13 @@
         "qwen3-5-0-8b-decision-model": {
           "name": "Qwen3.5-0.8B Decision Model",
           "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "tractus-decision-0-8b": {
+          "name": "Tractus Decision 0.8B",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -524558,8 +524572,22 @@
           "rank": null,
           "covered": 1
         },
+        "lightdecision-1-27b": {
+          "name": "LightDecision-1 27B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "ubiagent-meteor-v1-0-27b": {
           "name": "UbiAgent Meteor v1.0 27B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "singvl-s1-27b": {
+          "name": "SingVL S1 27B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -524677,8 +524705,22 @@
           "rank": null,
           "covered": 1
         },
+        "gs1-4b": {
+          "name": "GS1 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "kahn1-4b": {
           "name": "Kahn1 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "lightdecision-1-4b": {
+          "name": "LightDecision-1 4B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -524735,6 +524777,13 @@
         },
         "t-decision-1-9b": {
           "name": "T Decision 1 9B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "gs1-9b": {
+          "name": "GS1 9B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -524894,9 +524943,23 @@
           "rank": null,
           "covered": 1
         },
+        "qoder-decision-1": {
+          "name": "Qoder Decision 1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "deepseek-r1-hide-reasoning": {
           "name": "DeepSeek R1 (hide reasoning)",
           "org": "DeepSeek",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "drex-max-v1": {
+          "name": "Drex Max v1",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -524952,6 +525015,13 @@
         },
         "purplemist-mini-1-0": {
           "name": "PurpleMIST Mini 1.0",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "mobius-1": {
+          "name": "MOBIUS 1",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -525429,6 +525499,13 @@
         "yi-1-5-9b-chat": {
           "name": "Yi 1.5 9B Chat",
           "org": "01.AI",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "drex-v1-5": {
+          "name": "Drex v1.5",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -526161,13 +526238,6 @@
           "rank": null,
           "covered": 1
         },
-        "starlord-27b-v2-4": {
-          "name": "Starlord 27B V2.4",
-          "org": "Other",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "knowline-26b-a4b-gen2-5": {
           "name": "KnowLine 26B-A4B-Gen2.5",
           "org": "Other",
@@ -526413,6 +526483,13 @@
           "rank": null,
           "covered": 1
         },
+        "blink-27b": {
+          "name": "Blink 27B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "darwin-27b-rsi-decision": {
           "name": "Darwin 27B RSI Decision",
           "org": "Other",
@@ -526548,6 +526625,13 @@
         },
         "decision-2b": {
           "name": "Decision 2B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "tractus-decision-2b": {
+          "name": "Tractus Decision 2B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -527407,6 +527491,13 @@
           "rank": null,
           "covered": 1
         },
+        "tractus-decision-4b": {
+          "name": "Tractus Decision 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "decisor-4b": {
           "name": "Decisor 4B",
           "org": "Other",
@@ -527785,6 +527876,13 @@
           "rank": null,
           "covered": 1
         },
+        "polyphonic-v9": {
+          "name": "Polyphonic v9",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "ryotide-qwen9": {
           "name": "RYOTIDE Qwen9",
           "org": "Alibaba",
@@ -527801,6 +527899,13 @@
         },
         "bespoke-nimble-9b": {
           "name": "Bespoke Nimble 9B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "tractus-decision-9b": {
+          "name": "Tractus Decision 9B",
           "org": "Other",
           "index": null,
           "rank": null,
