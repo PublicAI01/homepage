@@ -528670,7 +528670,7 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T12:53:30.111Z",
+      "generatedAt": "2026-12-25T22:22:14.910Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -528703,7 +528703,7 @@
         "claude-opus-5-6": {
           "name": "Claude Opus 5.6",
           "org": "Anthropic",
-          "index": 69,
+          "index": 69.1,
           "rank": 1,
           "covered": 9
         },
@@ -528731,7 +528731,7 @@
         "claude-sonnet-5-6": {
           "name": "Claude Sonnet 5.6",
           "org": "Anthropic",
-          "index": 66.4,
+          "index": 66.5,
           "rank": 5,
           "covered": 9
         },
@@ -528920,7 +528920,7 @@
         "step-5": {
           "name": "Step 5",
           "org": "StepFun",
-          "index": 54.7,
+          "index": 54.6,
           "rank": 32,
           "covered": 5
         },
@@ -528941,7 +528941,7 @@
         "mistral-5-flash": {
           "name": "Mistral 5 Flash",
           "org": "Mistral",
-          "index": 53.8,
+          "index": 53.7,
           "rank": 35,
           "covered": 5
         },
@@ -528969,14 +528969,14 @@
         "claude-haiku-5-5": {
           "name": "Claude Haiku 5.5",
           "org": "Anthropic",
-          "index": 52.4,
+          "index": 52.3,
           "rank": 39,
           "covered": 11
         },
         "grok-4-7": {
           "name": "Grok 4.7",
           "org": "SpaceXAI",
-          "index": 52,
+          "index": 51.9,
           "rank": 40,
           "covered": 10
         },
@@ -529004,14 +529004,14 @@
         "muse-ember-1-1": {
           "name": "Muse Ember 1.1",
           "org": "Meta",
-          "index": 50.5,
+          "index": 50.4,
           "rank": 44,
           "covered": 5
         },
         "glm-5-3-flash": {
           "name": "GLM-5.3 Flash",
           "org": "Z.ai",
-          "index": 50.1,
+          "index": 50,
           "rank": 45,
           "covered": 12
         },
@@ -529025,7 +529025,7 @@
         "mimo-v2-6-pro": {
           "name": "MiMo V2.6 Pro",
           "org": "Xiaomi",
-          "index": 49.1,
+          "index": 49,
           "rank": 47,
           "covered": 8
         },
@@ -529074,14 +529074,14 @@
         "mistral-large-4": {
           "name": "Mistral Large 4",
           "org": "Mistral",
-          "index": 45.5,
+          "index": 45.4,
           "rank": 54,
           "covered": 9
         },
         "beam-1-0-501b-a23b": {
           "name": "Beam 1.0 501B A23B",
           "org": "reflection",
-          "index": 43.5,
+          "index": 43.4,
           "rank": 55,
           "covered": 7
         },
@@ -529095,7 +529095,7 @@
         "nvidia-nemotron-3-5-super-vl-120b-a12b": {
           "name": "NVIDIA Nemotron 3.5 Super VL 120B A12B",
           "org": "NVIDIA",
-          "index": 37.3,
+          "index": 37.2,
           "rank": 57,
           "covered": 9
         },
@@ -529484,15 +529484,15 @@
           "rank": null,
           "covered": 1
         },
-        "lightonocr-3-1b": {
-          "name": "LightOnOCR 3 1B",
+        "daybreak-blue": {
+          "name": "Daybreak Blue",
           "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
         },
-        "daybreak-blue": {
-          "name": "Daybreak Blue",
+        "lightonocr-3-1b": {
+          "name": "LightOnOCR 3 1B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -529539,6 +529539,13 @@
           "index": null,
           "rank": null,
           "covered": 1
+        },
+        "ling-3-3-flash": {
+          "name": "Ling 3.3 Flash",
+          "org": "InclusionAI",
+          "index": null,
+          "rank": null,
+          "covered": 2
         },
         "subq-savant-1-5": {
           "name": "SubQ Savant 1.5",
@@ -529764,13 +529771,6 @@
           "rank": null,
           "covered": 1
         },
-        "mimo-v2-pro": {
-          "name": "MiMo V2 Pro",
-          "org": "Xiaomi",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "gemini-3-pro": {
           "name": "Gemini 3 Pro",
           "org": "Google",
@@ -529784,6 +529784,13 @@
           "index": null,
           "rank": null,
           "covered": 9
+        },
+        "mimo-v2-pro": {
+          "name": "MiMo V2 Pro",
+          "org": "Xiaomi",
+          "index": null,
+          "rank": null,
+          "covered": 1
         },
         "minicpm-ocr-1-0": {
           "name": "MiniCPM-OCR 1.0",
@@ -529904,16 +529911,16 @@
           "rank": null,
           "covered": 3
         },
-        "gpt-5-3-chat": {
-          "name": "GPT-5.3 Chat",
-          "org": "OpenAI",
+        "ergo-1-0-12-11-26": {
+          "name": "Ergo 1.0 (12/11/26)",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
         },
-        "ergo-1-0-12-11-26": {
-          "name": "Ergo 1.0 (12/11/26)",
-          "org": "Other",
+        "gpt-5-3-chat": {
+          "name": "GPT-5.3 Chat",
+          "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 1
@@ -530142,19 +530149,19 @@
           "rank": null,
           "covered": 1
         },
-        "mimo-v2-6-flash": {
-          "name": "MiMo V2.6 Flash",
-          "org": "Xiaomi",
-          "index": null,
-          "rank": null,
-          "covered": 6
-        },
         "qwen3-30b-a3b-thinking": {
           "name": "Qwen3 30B A3B Thinking",
           "org": "Alibaba",
           "index": null,
           "rank": null,
           "covered": 3
+        },
+        "mimo-v2-6-flash": {
+          "name": "MiMo V2.6 Flash",
+          "org": "Xiaomi",
+          "index": null,
+          "rank": null,
+          "covered": 6
         },
         "qwen-3-coder": {
           "name": "Qwen 3 Coder",
@@ -530170,13 +530177,6 @@
           "rank": null,
           "covered": 3
         },
-        "muse-ember": {
-          "name": "Muse Ember",
-          "org": "Meta",
-          "index": null,
-          "rank": null,
-          "covered": 4
-        },
         "ling-3-0-tiny": {
           "name": "Ling 3.0 Tiny",
           "org": "InclusionAI",
@@ -530190,6 +530190,13 @@
           "index": null,
           "rank": null,
           "covered": 9
+        },
+        "muse-ember": {
+          "name": "Muse Ember",
+          "org": "Meta",
+          "index": null,
+          "rank": null,
+          "covered": 4
         },
         "qwen3-8-max": {
           "name": "Qwen3.8 Max",
@@ -530261,13 +530268,6 @@
           "rank": null,
           "covered": 7
         },
-        "gemma-4-26b-a4b": {
-          "name": "Gemma 4 26B A4B",
-          "org": "Google",
-          "index": null,
-          "rank": null,
-          "covered": 6
-        },
         "gemini-exp-1206": {
           "name": "Gemini Exp 1206",
           "org": "Google",
@@ -530282,6 +530282,13 @@
           "rank": null,
           "covered": 1
         },
+        "gemma-4-26b-a4b": {
+          "name": "Gemma 4 26B A4B",
+          "org": "Google",
+          "index": null,
+          "rank": null,
+          "covered": 6
+        },
         "muse-spark": {
           "name": "Muse Spark",
           "org": "Meta",
@@ -530289,19 +530296,19 @@
           "rank": null,
           "covered": 4
         },
-        "claude-sonnet-4-6": {
-          "name": "Claude Sonnet 4.6",
-          "org": "Anthropic",
-          "index": null,
-          "rank": null,
-          "covered": 9
-        },
         "k2-horizon-0-9b": {
           "name": "K2 Horizon 0.9B",
           "org": "Institute of Foundation Models",
           "index": null,
           "rank": null,
           "covered": 1
+        },
+        "claude-sonnet-4-6": {
+          "name": "Claude Sonnet 4.6",
+          "org": "Anthropic",
+          "index": null,
+          "rank": null,
+          "covered": 9
         },
         "gpt-5-1": {
           "name": "GPT-5.1",
@@ -530359,19 +530366,19 @@
           "rank": null,
           "covered": 1
         },
-        "wevisdoc-2b": {
-          "name": "WeVisDoc 2B",
-          "org": "Other",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "o3": {
           "name": "O3",
           "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 11
+        },
+        "wevisdoc-2b": {
+          "name": "WeVisDoc 2B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
         },
         "qwen3-5-397b-a17b": {
           "name": "Qwen3.5 397B A17B",
@@ -530513,19 +530520,19 @@
           "rank": null,
           "covered": 1
         },
-        "jina-ocr-v1": {
-          "name": "Jina OCR V1",
-          "org": "Other",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "kimi-k2-6": {
           "name": "Kimi K2.6",
           "org": "Moonshot",
           "index": null,
           "rank": null,
           "covered": 8
+        },
+        "jina-ocr-v1": {
+          "name": "Jina OCR V1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
         },
         "mistral-small-4": {
           "name": "Mistral Small 4",
@@ -530576,6 +530583,13 @@
           "rank": null,
           "covered": 2
         },
+        "step-3-7-flash": {
+          "name": "Step 3.7 Flash",
+          "org": "StepFun",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "deepseek-ocr-2": {
           "name": "DeepSeek OCR 2",
           "org": "DeepSeek",
@@ -530586,13 +530600,6 @@
         "paddleocr-vl": {
           "name": "PaddleOCR VL",
           "org": "Other",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
-        "step-3-7-flash": {
-          "name": "Step 3.7 Flash",
-          "org": "StepFun",
           "index": null,
           "rank": null,
           "covered": 1
@@ -530625,19 +530632,19 @@
           "rank": null,
           "covered": 5
         },
-        "beam-2-0-pre-rl-checkpoint": {
-          "name": "Beam 2.0 (Pre-RL Checkpoint)",
-          "org": "Reflection",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "muse-glimmer": {
           "name": "Muse Glimmer",
           "org": "Meta",
           "index": null,
           "rank": null,
           "covered": 3
+        },
+        "beam-2-0-pre-rl-checkpoint": {
+          "name": "Beam 2.0 (Pre-RL Checkpoint)",
+          "org": "Reflection",
+          "index": null,
+          "rank": null,
+          "covered": 1
         },
         "gpt-5-mini": {
           "name": "GPT-5 mini",
@@ -530674,19 +530681,19 @@
           "rank": null,
           "covered": 4
         },
-        "amazon-nova-2-lite": {
-          "name": "Amazon Nova 2 Lite",
-          "org": "Amazon",
-          "index": null,
-          "rank": null,
-          "covered": 5
-        },
         "devstral-2": {
           "name": "Devstral 2",
           "org": "Mistral",
           "index": null,
           "rank": null,
           "covered": 3
+        },
+        "amazon-nova-2-lite": {
+          "name": "Amazon Nova 2 Lite",
+          "org": "Amazon",
+          "index": null,
+          "rank": null,
+          "covered": 5
         },
         "grok-4-3": {
           "name": "Grok 4.3",
@@ -530730,16 +530737,16 @@
           "rank": null,
           "covered": 2
         },
-        "ling-3-1-flash": {
-          "name": "Ling 3.1 Flash",
-          "org": "InclusionAI",
+        "k-exaone-2-0": {
+          "name": "K-EXAONE 2.0",
+          "org": "LG AI Research",
           "index": null,
           "rank": null,
           "covered": 2
         },
-        "k-exaone-2-0": {
-          "name": "K-EXAONE 2.0",
-          "org": "LG AI Research",
+        "ling-3-1-flash": {
+          "name": "Ling 3.1 Flash",
+          "org": "InclusionAI",
           "index": null,
           "rank": null,
           "covered": 2
@@ -530772,19 +530779,19 @@
           "rank": null,
           "covered": 3
         },
-        "deepseek-r1": {
-          "name": "DeepSeek R1",
-          "org": "DeepSeek",
-          "index": null,
-          "rank": null,
-          "covered": 12
-        },
         "glm-5": {
           "name": "GLM-5",
           "org": "Z.ai",
           "index": null,
           "rank": null,
           "covered": 6
+        },
+        "deepseek-r1": {
+          "name": "DeepSeek R1",
+          "org": "DeepSeek",
+          "index": null,
+          "rank": null,
+          "covered": 12
         },
         "qwen3-6-27b": {
           "name": "Qwen3.6 27B",
@@ -530793,19 +530800,19 @@
           "rank": null,
           "covered": 5
         },
-        "nex-n3-flash": {
-          "name": "Nex N3-Flash",
-          "org": "Shanghai Innovation Institute",
-          "index": null,
-          "rank": null,
-          "covered": 1
-        },
         "gpt-5-2-pro": {
           "name": "GPT-5.2 Pro",
           "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 2
+        },
+        "kimi-k2-thinking": {
+          "name": "Kimi K2 Thinking",
+          "org": "Moonshot",
+          "index": null,
+          "rank": null,
+          "covered": 4
         },
         "gpt-5": {
           "name": "GPT-5",
@@ -530814,12 +530821,12 @@
           "rank": null,
           "covered": 10
         },
-        "kimi-k2-thinking": {
-          "name": "Kimi K2 Thinking",
-          "org": "Moonshot",
+        "nex-n3-flash": {
+          "name": "Nex N3-Flash",
+          "org": "Shanghai Innovation Institute",
           "index": null,
           "rank": null,
-          "covered": 4
+          "covered": 1
         },
         "llama-3-405b": {
           "name": "Llama 3 405B",
@@ -530898,19 +530905,19 @@
           "rank": null,
           "covered": 12
         },
-        "deepseek-v3-1-terminus": {
-          "name": "DeepSeek V3.1 Terminus",
-          "org": "DeepSeek",
-          "index": null,
-          "rank": null,
-          "covered": 4
-        },
         "mistral-medium-3-1": {
           "name": "Mistral Medium 3.1",
           "org": "Mistral",
           "index": null,
           "rank": null,
           "covered": 5
+        },
+        "deepseek-v3-1-terminus": {
+          "name": "DeepSeek V3.1 Terminus",
+          "org": "DeepSeek",
+          "index": null,
+          "rank": null,
+          "covered": 4
         },
         "glm-4-6": {
           "name": "GLM-4.6",
@@ -530989,19 +530996,19 @@
           "rank": null,
           "covered": 4
         },
-        "ling-3-0-flash-fin": {
-          "name": "Ling 3.0 Flash Fin",
-          "org": "InclusionAI",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "nvidia-nemotron-3-ultra-550b-a55b": {
           "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
           "org": "NVIDIA",
           "index": null,
           "rank": null,
           "covered": 7
+        },
+        "ling-3-0-flash-fin": {
+          "name": "Ling 3.0 Flash Fin",
+          "org": "InclusionAI",
+          "index": null,
+          "rank": null,
+          "covered": 3
         },
         "solar-mini-4-5": {
           "name": "Solar Mini 4.5",
@@ -531066,6 +531073,13 @@
           "rank": null,
           "covered": 3
         },
+        "gpt-4-1": {
+          "name": "GPT-4.1",
+          "org": "OpenAI",
+          "index": null,
+          "rank": null,
+          "covered": 10
+        },
         "mercury-2": {
           "name": "Mercury 2",
           "org": "Inception AI",
@@ -531079,13 +531093,6 @@
           "index": null,
           "rank": null,
           "covered": 4
-        },
-        "gpt-4-1": {
-          "name": "GPT-4.1",
-          "org": "OpenAI",
-          "index": null,
-          "rank": null,
-          "covered": 10
         },
         "k2-horizon-mova-36b-a4b": {
           "name": "K2 Horizon MoVA 36B A4B",
@@ -531115,20 +531122,6 @@
           "rank": null,
           "covered": 1
         },
-        "llama-3-1-405b-instruct": {
-          "name": "Llama 3.1 405B Instruct",
-          "org": "Meta",
-          "index": null,
-          "rank": null,
-          "covered": 5
-        },
-        "muse-glimmer-1-5": {
-          "name": "Muse Glimmer 1.5",
-          "org": "Meta",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "qwen3-5-35b-a3b": {
           "name": "Qwen3.5 35B A3B",
           "org": "Alibaba",
@@ -531136,12 +531129,12 @@
           "rank": null,
           "covered": 4
         },
-        "qwen3-32b": {
-          "name": "Qwen3 32B",
-          "org": "Alibaba",
+        "llama-3-1-405b-instruct": {
+          "name": "Llama 3.1 405B Instruct",
+          "org": "Meta",
           "index": null,
           "rank": null,
-          "covered": 6
+          "covered": 5
         },
         "gpt-3-5": {
           "name": "GPT 3.5",
@@ -531150,12 +531143,19 @@
           "rank": null,
           "covered": 1
         },
-        "gpt-5-2-chat": {
-          "name": "GPT-5.2 Chat",
-          "org": "OpenAI",
+        "qwen3-32b": {
+          "name": "Qwen3 32B",
+          "org": "Alibaba",
           "index": null,
           "rank": null,
-          "covered": 1
+          "covered": 6
+        },
+        "muse-glimmer-1-5": {
+          "name": "Muse Glimmer 1.5",
+          "org": "Meta",
+          "index": null,
+          "rank": null,
+          "covered": 3
         },
         "glm-4-7": {
           "name": "GLM-4.7",
@@ -531178,6 +531178,20 @@
           "rank": null,
           "covered": 5
         },
+        "gpt-5-2-chat": {
+          "name": "GPT-5.2 Chat",
+          "org": "OpenAI",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "minimax-01": {
+          "name": "MiniMax 01",
+          "org": "MiniMax",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "qwen3-next-80b-a3b-instruct": {
           "name": "Qwen3 Next 80B A3B Instruct",
           "org": "Alibaba",
@@ -531191,13 +531205,6 @@
           "index": null,
           "rank": null,
           "covered": 9
-        },
-        "minimax-01": {
-          "name": "MiniMax 01",
-          "org": "MiniMax",
-          "index": null,
-          "rank": null,
-          "covered": 1
         },
         "k2-horizon-3-7b": {
           "name": "K2 Horizon 3.7B",
@@ -531248,13 +531255,6 @@
           "rank": null,
           "covered": 9
         },
-        "qwen4-35b-a3b": {
-          "name": "Qwen4 35B A3B",
-          "org": "Alibaba",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "jamba-1-6-large": {
           "name": "Jamba 1.6 Large",
           "org": "AI21",
@@ -531269,19 +531269,19 @@
           "rank": null,
           "covered": 2
         },
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B A3B",
+          "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 3
+        },
         "gemini-2-5-flash": {
           "name": "Gemini 2.5 Flash",
           "org": "Google",
           "index": null,
           "rank": null,
           "covered": 11
-        },
-        "kimi-k2-7-code": {
-          "name": "Kimi K2.7 Code",
-          "org": "Moonshot",
-          "index": null,
-          "rank": null,
-          "covered": 6
         },
         "gpt-oss-20b": {
           "name": "GPT OSS 20B",
@@ -531297,19 +531297,19 @@
           "rank": null,
           "covered": 2
         },
+        "kimi-k2-7-code": {
+          "name": "Kimi K2.7 Code",
+          "org": "Moonshot",
+          "index": null,
+          "rank": null,
+          "covered": 6
+        },
         "gpt-4o": {
           "name": "GPT-4o",
           "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 11
-        },
-        "mistral-medium-3-5": {
-          "name": "Mistral Medium 3.5",
-          "org": "Mistral",
-          "index": null,
-          "rank": null,
-          "covered": 5
         },
         "llama-3-3-nemotron-super": {
           "name": "Llama 3.3 Nemotron Super",
@@ -531324,6 +531324,13 @@
           "index": null,
           "rank": null,
           "covered": 2
+        },
+        "mistral-medium-3-5": {
+          "name": "Mistral Medium 3.5",
+          "org": "Mistral",
+          "index": null,
+          "rank": null,
+          "covered": 5
         },
         "gpt-5-nano": {
           "name": "GPT-5 nano",
@@ -531346,19 +531353,19 @@
           "rank": null,
           "covered": 6
         },
-        "quasar-438b-based-on-glm-5-2": {
-          "name": "Quasar 438B (Based on GLM-5.2)",
-          "org": "Multiverse Computing",
-          "index": null,
-          "rank": null,
-          "covered": 2
-        },
         "qwen3-235b-a22b-instruct": {
           "name": "Qwen3 235B A22B Instruct",
           "org": "Alibaba",
           "index": null,
           "rank": null,
           "covered": 11
+        },
+        "quasar-438b-based-on-glm-5-2": {
+          "name": "Quasar 438B (Based on GLM-5.2)",
+          "org": "Multiverse Computing",
+          "index": null,
+          "rank": null,
+          "covered": 2
         },
         "nvidia-nemotron-3-super-120b-a12b": {
           "name": "NVIDIA Nemotron 3 Super 120B A12B",
@@ -531395,16 +531402,16 @@
           "rank": null,
           "covered": 7
         },
-        "gpt-4-turbo": {
-          "name": "GPT-4 Turbo",
-          "org": "OpenAI",
+        "gemini-2-5-flash-lite": {
+          "name": "Gemini 2.5 Flash-Lite",
+          "org": "Google",
           "index": null,
           "rank": null,
           "covered": 6
         },
-        "gemini-2-5-flash-lite": {
-          "name": "Gemini 2.5 Flash-Lite",
-          "org": "Google",
+        "gpt-4-turbo": {
+          "name": "GPT-4 Turbo",
+          "org": "OpenAI",
           "index": null,
           "rank": null,
           "covered": 6
@@ -531577,19 +531584,19 @@
           "rank": null,
           "covered": 7
         },
-        "grok-2": {
-          "name": "Grok 2",
-          "org": "SpaceXAI",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "longcat-flash-chat": {
           "name": "LongCat Flash Chat",
           "org": "Meituan",
           "index": null,
           "rank": null,
           "covered": 2
+        },
+        "grok-2": {
+          "name": "Grok 2",
+          "org": "SpaceXAI",
+          "index": null,
+          "rank": null,
+          "covered": 3
         },
         "jt-4-1-flash-236b-a21b": {
           "name": "JT-4.1 Flash 236B A21B",
@@ -531633,19 +531640,19 @@
           "rank": null,
           "covered": 9
         },
-        "solar-pro-4": {
-          "name": "Solar Pro 4",
-          "org": "Upstage",
-          "index": null,
-          "rank": null,
-          "covered": 3
-        },
         "command-a": {
           "name": "Command A",
           "org": "Cohere",
           "index": null,
           "rank": null,
           "covered": 6
+        },
+        "solar-pro-4": {
+          "name": "Solar Pro 4",
+          "org": "Upstage",
+          "index": null,
+          "rank": null,
+          "covered": 3
         },
         "openbmb-1b": {
           "name": "OpenBMB 1B",
@@ -531682,6 +531689,13 @@
           "rank": null,
           "covered": 1
         },
+        "mimo-v2-5": {
+          "name": "MiMo V2.5",
+          "org": "Xiaomi",
+          "index": null,
+          "rank": null,
+          "covered": 4
+        },
         "mistral-small-3-2": {
           "name": "Mistral Small 3.2",
           "org": "Mistral",
@@ -531695,13 +531709,6 @@
           "index": null,
           "rank": null,
           "covered": 7
-        },
-        "mimo-v2-5": {
-          "name": "MiMo V2.5",
-          "org": "Xiaomi",
-          "index": null,
-          "rank": null,
-          "covered": 4
         },
         "gpt-4-5": {
           "name": "GPT-4.5",
@@ -531766,6 +531773,13 @@
           "rank": null,
           "covered": 3
         },
+        "minicpm5-15b-a2-5b": {
+          "name": "MiniCPM5 15B A2.5B",
+          "org": "OpenBMB",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "mistral-large-2": {
           "name": "Mistral Large 2",
           "org": "Mistral",
@@ -531786,13 +531800,6 @@
           "index": null,
           "rank": null,
           "covered": 4
-        },
-        "minicpm5-15b-a2-5b": {
-          "name": "MiniCPM5 15B A2.5B",
-          "org": "OpenBMB",
-          "index": null,
-          "rank": null,
-          "covered": 1
         },
         "solar-mini-4": {
           "name": "Solar Mini 4",
@@ -531976,19 +531983,19 @@
           "rank": null,
           "covered": 4
         },
-        "mercury-3": {
-          "name": "Mercury 3",
-          "org": "Inception AI",
-          "index": null,
-          "rank": null,
-          "covered": 2
-        },
         "nanbeige4-3-3b": {
           "name": "Nanbeige4.3 3B",
           "org": "Nanbeige",
           "index": null,
           "rank": null,
           "covered": 1
+        },
+        "mercury-3": {
+          "name": "Mercury 3",
+          "org": "Inception AI",
+          "index": null,
+          "rank": null,
+          "covered": 2
         },
         "nex-n2-pro-based-on-qwen3-5-397b-a17b": {
           "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
@@ -533488,9 +533495,37 @@
           "rank": null,
           "covered": 1
         },
+        "gliner2-large-v1": {
+          "name": "GLiNER2 Large v1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "qwen2-5-7b-instruct-1m": {
           "name": "Qwen2.5 7B Instruct 1M",
           "org": "Alibaba",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "gliner2-5-base-v1": {
+          "name": "GLiNER2.5 Base v1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "gliner2-5-multi-v1": {
+          "name": "GLiNER2.5 Multi v1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "gliner2-5-small-v1": {
+          "name": "GLiNER2.5 Small v1",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -533686,6 +533721,13 @@
         },
         "lightdecision-1-4b": {
           "name": "LightDecision-1 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "mako-4b-v1-0": {
+          "name": "Mako 4B v1.0",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -533910,6 +533952,13 @@
         },
         "qoder-decision-1": {
           "name": "Qoder Decision 1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "wetext-decision-v1": {
+          "name": "WeText Decision V1",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -534275,6 +534324,13 @@
         "jev-1-16-0": {
           "name": "Jev 1.16.0",
           "org": "TypeSafe AI",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "dawdun-4b-v1-2": {
+          "name": "DawDun 4B v1.2",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
@@ -537369,6 +537425,13 @@
         "jamba-instruct": {
           "name": "Jamba Instruct",
           "org": "AI21",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "jeff": {
+          "name": "Jeff",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1

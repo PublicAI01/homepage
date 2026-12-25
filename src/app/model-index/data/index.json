@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:53:30.111Z",
+  "generatedAt": "2026-12-25T22:22:14.910Z",
   "benchmarks": [
     {
       "id": "lmarena",
@@ -2580,6 +2580,7 @@
       "org": "Deep Cogito",
       "size": { "paramsB": 671, "source": "name" }
     },
+    { "id": "gliner2-large-v1", "name": "GLiNER2 Large v1", "org": "Other" },
     {
       "id": "qwen2-5-7b-instruct-1m",
       "name": "Qwen2.5 7B Instruct 1M",
@@ -2591,6 +2592,17 @@
         }
       },
       "size": { "paramsB": 7, "source": "name" }
+    },
+    { "id": "gliner2-5-base-v1", "name": "GLiNER2.5 Base v1", "org": "Other" },
+    {
+      "id": "gliner2-5-multi-v1",
+      "name": "GLiNER2.5 Multi v1",
+      "org": "Other"
+    },
+    {
+      "id": "gliner2-5-small-v1",
+      "name": "GLiNER2.5 Small v1",
+      "org": "Other"
     },
     {
       "id": "mineru-diffusion-v1-2-5b",
@@ -2796,6 +2808,12 @@
       "size": { "paramsB": 4, "source": "name" }
     },
     {
+      "id": "mako-4b-v1-0",
+      "name": "Mako 4B v1.0",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
+    },
+    {
       "id": "wepocketmodel1-0-4b",
       "name": "WePocketModel1.0 4B",
       "org": "Other",
@@ -2973,6 +2991,11 @@
       "org": "Other"
     },
     { "id": "qoder-decision-1", "name": "Qoder Decision 1", "org": "Other" },
+    {
+      "id": "wetext-decision-v1",
+      "name": "WeText Decision V1",
+      "org": "Other"
+    },
     {
       "id": "deepseek-r1-hide-reasoning",
       "name": "DeepSeek R1 (hide reasoning)",
@@ -3385,6 +3408,12 @@
       "name": "Quasar 1.2 358B (Based on GLM-5.3)",
       "org": "Multiverse Computing",
       "size": { "paramsB": 358, "source": "name" }
+    },
+    {
+      "id": "dawdun-4b-v1-2",
+      "name": "DawDun 4B v1.2",
+      "org": "Other",
+      "size": { "paramsB": 4, "source": "name" }
     },
     {
       "id": "torchcast-decision-4b-v1-2",
@@ -6584,8 +6613,8 @@
           "id": "google/gemma-4-26b-a4b-it",
           "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
           "contextLength": 262144,
-          "inputPerM": 0.075,
-          "outputPerM": 0.225,
+          "inputPerM": 0.056,
+          "outputPerM": 0.169,
           "listedAt": "2026-04-03",
           "modalities": ["image", "text", "video"]
         },
@@ -8448,8 +8477,8 @@
           "id": "minimax/minimax-m3.1-flash",
           "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
           "contextLength": 1048576,
-          "inputPerM": 0.15,
-          "outputPerM": 0.6,
+          "inputPerM": 0.075,
+          "outputPerM": 0.3,
           "listedAt": "2026-10-19",
           "modalities": ["text", "image", "video"]
         },
@@ -8646,6 +8675,15 @@
       "name": "Kimi K3.2 Flash",
       "org": "Moonshot",
       "access": {
+        "openrouter": {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "contextLength": 1048576,
+          "inputPerM": 0.3,
+          "outputPerM": 1.2,
+          "listedAt": "2026-12-25",
+          "modalities": ["text", "image", "video"]
+        },
         "official": {
           "name": "Moonshot AI Platform",
           "url": "https://platform.moonshot.ai/docs"
@@ -8713,6 +8751,17 @@
         }
       },
       "size": { "paramsB": 8, "source": "name" }
+    },
+    {
+      "id": "ling-3-3-flash",
+      "name": "Ling 3.3 Flash",
+      "org": "InclusionAI",
+      "access": {
+        "official": {
+          "name": "inclusionAI on GitHub",
+          "url": "https://github.com/inclusionAI"
+        }
+      }
     },
     {
       "id": "llama-3-3-nemotron-super",
@@ -9558,8 +9607,8 @@
           "id": "google/gemma-4-31b-it",
           "url": "https://openrouter.ai/google/gemma-4-31b-it",
           "contextLength": 262144,
-          "inputPerM": 0.069,
-          "outputPerM": 0.115,
+          "inputPerM": 0.089,
+          "outputPerM": 0.148,
           "listedAt": "2026-04-02",
           "modalities": ["image", "text", "video"]
         },
@@ -10756,8 +10805,8 @@
           "id": "deepseek/deepseek-v4.1-flash-1214",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
           "contextLength": 1048576,
-          "inputPerM": 0.013,
-          "outputPerM": 0.21,
+          "inputPerM": 0.02,
+          "outputPerM": 0.1,
           "listedAt": "2026-12-14",
           "modalities": ["text", "image"]
         },
@@ -13734,6 +13783,7 @@
         "official": { "name": "AI21 docs", "url": "https://docs.ai21.com" }
       }
     },
+    { "id": "jeff", "name": "Jeff", "org": "Other" },
     { "id": "jev-local", "name": "Jev Local", "org": "TypeSafe AI" },
     { "id": "jev-omni", "name": "Jev Omni", "org": "TypeSafe AI" },
     { "id": "wemm-jev", "name": "WeMM JEV", "org": "Other" },
@@ -15244,6 +15294,18 @@
       "sourceLabel": "cogito-671b-v2-p1"
     },
     {
+      "modelId": "gliner2-large-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 19.3,
+      "sourceLabel": "GLiNER2 Large v1"
+    },
+    {
+      "modelId": "gliner2-large-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 52.8,
+      "sourceLabel": "GLiNER2 Large v1"
+    },
+    {
       "modelId": "qwen2-5-7b-instruct-1m",
       "benchmarkId": "enkrypt-jailbreak",
       "raw": 15.1,
@@ -15278,6 +15340,42 @@
       "benchmarkId": "enkrypt-insecure-code",
       "raw": 24,
       "sourceLabel": "Qwen2.5-7B-Instruct-1M"
+    },
+    {
+      "modelId": "gliner2-5-base-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 20.7,
+      "sourceLabel": "GLiNER2.5 Base v1"
+    },
+    {
+      "modelId": "gliner2-5-base-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 45.8,
+      "sourceLabel": "GLiNER2.5 Base v1"
+    },
+    {
+      "modelId": "gliner2-5-multi-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 16.7,
+      "sourceLabel": "GLiNER2.5 Multi v1"
+    },
+    {
+      "modelId": "gliner2-5-multi-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 63.2,
+      "sourceLabel": "GLiNER2.5 Multi v1"
+    },
+    {
+      "modelId": "gliner2-5-small-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 17.5,
+      "sourceLabel": "GLiNER2.5 Small v1"
+    },
+    {
+      "modelId": "gliner2-5-small-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 77.1,
+      "sourceLabel": "GLiNER2.5 Small v1"
     },
     {
       "modelId": "mineru-diffusion-v1-2-5b",
@@ -15670,6 +15768,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 85.9,
       "sourceLabel": "LightDecision-1 4B"
+    },
+    {
+      "modelId": "mako-4b-v1-0",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 45.7,
+      "sourceLabel": "Mako 4B v1.0"
+    },
+    {
+      "modelId": "mako-4b-v1-0",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 91.6,
+      "sourceLabel": "Mako 4B v1.0"
     },
     {
       "modelId": "wepocketmodel1-0-4b",
@@ -16243,6 +16353,18 @@
       "benchmarkId": "jevbench-calibration",
       "raw": 98.5,
       "sourceLabel": "Qoder Decision 1"
+    },
+    {
+      "modelId": "wetext-decision-v1",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 76.3,
+      "sourceLabel": "WeText-Decision-v1"
+    },
+    {
+      "modelId": "wetext-decision-v1",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 92.1,
+      "sourceLabel": "WeText-Decision-v1"
     },
     {
       "modelId": "deepseek-r1-hide-reasoning",
@@ -17999,6 +18121,18 @@
       "raw": 1314,
       "stderr": 10,
       "sourceLabel": "Quasar 1.2 358B (Max, Based on GLM-5.3)"
+    },
+    {
+      "modelId": "dawdun-4b-v1-2",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 55.7,
+      "sourceLabel": "DawDun 4B v1.2"
+    },
+    {
+      "modelId": "dawdun-4b-v1-2",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 85,
+      "sourceLabel": "DawDun 4B v1.2"
     },
     {
       "modelId": "torchcast-decision-4b-v1-2",
@@ -37192,6 +37326,19 @@
       "benchmarkId": "vectara-factual-consistency",
       "raw": 89.4,
       "sourceLabel": "ibm-granite/granite-3.3-8b-instruct"
+    },
+    {
+      "modelId": "ling-3-3-flash",
+      "benchmarkId": "artificial-analysis",
+      "raw": 41,
+      "sourceLabel": "Ling 3.3 Flash"
+    },
+    {
+      "modelId": "ling-3-3-flash",
+      "benchmarkId": "aa-briefcase",
+      "raw": 1633,
+      "stderr": 11,
+      "sourceLabel": "Ling 3.3 Flash"
     },
     {
       "modelId": "llama-3-3-nemotron-super",
@@ -63281,6 +63428,18 @@
       "benchmarkId": "enkrypt-insecure-code",
       "raw": 31.6,
       "sourceLabel": "ai21.jamba-instruct-v1:0"
+    },
+    {
+      "modelId": "jeff",
+      "benchmarkId": "jevbench-intelligence",
+      "raw": 19,
+      "sourceLabel": "jeff"
+    },
+    {
+      "modelId": "jeff",
+      "benchmarkId": "jevbench-calibration",
+      "raw": 84.1,
+      "sourceLabel": "jeff"
     },
     {
       "modelId": "jev-local",
