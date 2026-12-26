@@ -448,18 +448,57 @@ export function diff(
       });
     }
   }
-  // Whether anyone alive in `to` spoke for it, or — when a model that
-  // absorbed it has itself since left — whether it is in that model's
-  // lineage: B merged into A on day 2 and A left on day 3 read as two
-  // departures (2026-09-20).
-  const absorbed = new Set<string>();
+  // A departure is followed forward through the window's renames before
+  // it is called one. B merged into A on day 2 and A left on day 3 read as
+  // two departures (2026-09-20); the fix suppressed every id a rename had
+  // taken over — and so a model renamed B → C on day 2 that left on day 5
+  // was reported by nobody: B as "absorbed", C as never having been in
+  // `from`. Over 81 weekly windows of the real history, 36 such exits went
+  // unreported, qwen-qwen3 → qwen-qwen3-max → gone among them (2026-12-26).
+  // So each departed id walks to the end of its chain: if any id on the
+  // way is still listed in `to`, the model is there under a new name; if
+  // none is, the line is gone, and it left under the last name it carried
+  // — once per line, however many old ids fed into it.
+  const successors = new Map<string, Set<string>>();
   for (const e of all)
     if (e.date > from.date && e.date <= to.date)
-      for (const olds of Object.values(e.aliases ?? {}))
-        for (const old of olds) absorbed.add(old);
+      for (const [now, olds] of Object.entries(e.aliases ?? {}))
+        for (const old of olds)
+          if (old !== now)
+            successors.set(old, (successors.get(old) ?? new Set()).add(now));
+  const lastSeen = (id: string) => {
+    for (let i = all.length - 1; i >= 0; i--) {
+      const m = all[i].date <= to.date ? all[i].models[id] : undefined;
+      if (m) return m;
+    }
+    return undefined;
+  };
+  const reported = new Set<string>();
   for (const [id, was] of Object.entries(from.models)) {
-    if (!to.models[id] && !spokenFor.has(id) && !absorbed.has(id))
-      models.push({ id, name: was.name, org: was.org, kind: 'left' });
+    if (to.models[id] || spokenFor.has(id)) continue;
+    // Every id the line was known by, oldest first; `seen` so a malformed
+    // history cannot spin.
+    const seen = new Set<string>([id]);
+    const queue = [id];
+    let alive = false;
+    for (const cur of queue) {
+      if (to.models[cur]) alive = true;
+      for (const next of successors.get(cur) ?? [])
+        if (!seen.has(next)) {
+          seen.add(next);
+          queue.push(next);
+        }
+    }
+    if (alive) continue;
+    // The ids with no successor are where the line ended; a split that
+    // then lost both halves is two exits, a merge that left is one.
+    const ends = [...seen].filter((s) => !successors.has(s));
+    for (const end of ends.length ? ends : [id]) {
+      if (reported.has(end)) continue;
+      reported.add(end);
+      const m = lastSeen(end) ?? was;
+      models.push({ id: end, name: m.name, org: m.org, kind: 'left' });
+    }
   }
   const order = { ranked: 0, unranked: 1, moved: 2, entered: 3, left: 4 };
   models.sort(

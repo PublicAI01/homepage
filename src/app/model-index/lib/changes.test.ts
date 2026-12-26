@@ -179,6 +179,20 @@ describe('renames and merges', () => {
     expect(c.models.find((m) => m.id === 'newcomer')?.kind).toBe('entered');
     expect(c.models.find((m) => m.id === 'grok-4-20')?.kind).toBe('left');
   });
+
+  it('reports a model renamed and then gone as one exit, under its last name', () => {
+    // qwen3 became qwen3-max on day 2 and was gone by day 5. Across a window
+    // spanning both, the old id was written off as "absorbed" and the new
+    // one had never been in `from`, so neither was reported: 36 such exits
+    // across 81 weekly windows of the real history (2026-12-26).
+    const d5 = entry('2026-09-05', { 'grok-4-20': [8, 56], other: [1, 70] });
+    const c = diff(d1, d5, '2026-09-01', 1, [...all, d5]);
+    const left = c.models.filter((m) => m.kind === 'left');
+    expect(left.map((m) => m.id)).toEqual(['qwen3-max']);
+    expect(left[0].name).toBe('QWEN3-MAX');
+    expect(c.models.find((m) => m.id === 'qwen3')).toBeUndefined();
+    expect(c.models.find((m) => m.id === 'grok-4-20-2')).toBeUndefined();
+  });
 });
 
 describe('a source arriving with its back catalogue', () => {
