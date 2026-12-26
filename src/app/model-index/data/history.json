@@ -537717,7 +537717,7 @@
     },
     {
       "date": "2026-12-26",
-      "generatedAt": "2026-12-26T12:11:28.822Z",
+      "generatedAt": "2026-12-26T21:17:36.573Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -542745,6 +542745,13 @@
           "rank": null,
           "covered": 1
         },
+        "domr-decide-loop-4b-v1": {
+          "name": "Domr Decide Loop 4B v1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "deck-4b-v1-0": {
           "name": "deck-4B v1.0",
           "org": "Other",
@@ -543935,6 +543942,13 @@
           "rank": null,
           "covered": 1
         },
+        "sieve-27b-v2": {
+          "name": "Sieve 27B V2",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "starlord-27b-v2-0": {
           "name": "Starlord 27B V2.0",
           "org": "Other",
@@ -545076,6 +545090,13 @@
           "rank": null,
           "covered": 1
         },
+        "vllm-sr-d3-flash": {
+          "name": "vLLM-SR d3-flash",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "vllm-sr-d3-mini": {
           "name": "vLLM-SR d3-mini",
           "org": "Other",
@@ -545685,6 +545706,20 @@
           "rank": null,
           "covered": 1
         },
+        "rsi-jev-v7-0-vl-4b": {
+          "name": "RSI-Jev v7.0-VL 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "rsi-jev-v7-1-vl-4b": {
+          "name": "RSI-Jev v7.1-VL 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "amber-4b": {
           "name": "Amber 4B",
           "org": "Other",
@@ -545722,6 +545757,13 @@
         },
         "iota-decide-4b": {
           "name": "Iota Decide 4B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "uzhi-decide-4b": {
+          "name": "Uzhi Decide 4B",
           "org": "Other",
           "index": null,
           "rank": null,
@@ -546191,6 +546233,13 @@
         },
         "bespoke-nimble-9b": {
           "name": "Bespoke Nimble 9B",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "uzhi-decide-9b": {
+          "name": "Uzhi Decide 9B",
           "org": "Other",
           "index": null,
           "rank": null,
