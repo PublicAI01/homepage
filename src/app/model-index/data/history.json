@@ -546865,7 +546865,7 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T12:25:35.046Z",
+      "generatedAt": "2026-12-27T21:45:35.646Z",
       "sources": [
         "lmarena",
         "artificial-analysis",
@@ -551501,6 +551501,13 @@
           "rank": null,
           "covered": 1
         },
+        "ameli-decision-0-6b-v1-1": {
+          "name": "Ameli Decision 0.6B v1.1",
+          "org": "Other",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
         "raw-qwen3-0-6b-direct-logits": {
           "name": "Raw Qwen3 0.6B direct logits",
           "org": "Alibaba",
@@ -552197,6 +552204,13 @@
         "titan-text-express-v1": {
           "name": "Titan Text Express V1",
           "org": "Amazon",
+          "index": null,
+          "rank": null,
+          "covered": 1
+        },
+        "ezpz-1": {
+          "name": "Ezpz 1",
+          "org": "Other",
           "index": null,
           "rank": null,
           "covered": 1
